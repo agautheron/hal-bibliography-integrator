@@ -1,6 +1,7 @@
 import { fetchJournalData } from "./scopus";
 import { fetchArticleData } from "./semantic";
 import { fetchJournalQuartile } from "./scimago";
+import { fetchConferenceRank } from "./conference";
 import { fetchOpenAlexSource, fetchOpenAlexWork } from "../../../js/hbi_openalex";
 import artscore_data from '../data/scimagojr.json';
 
@@ -45,6 +46,30 @@ async function get_journal_metric(articleData, config, debug) {
         throw new Error(`No 2-year mean citedness for ${journal["display_name"]}`);
     }
     return { "label": "Cites/doc", "title": "2-year mean citedness: average citations per article (OpenAlex)", "score": score.toFixed(1), "url": journal["id"] };
+}
+
+/*
+Gather the data displayed next to a conference paper or a poster:
+    - Citations: as for an article
+    - Rank of the conference: see conference.js
+*/
+export async function get_confdata(data, config, debug = false) {
+    const [conference, citations] = await Promise.allSettled([
+        fetchConferenceRank(data, config),
+        get_citations(data, config, debug),
+    ]);
+
+    // Many conference papers have no DOI or no known ranking: this is not an error
+    if (debug) {
+        for (const result of [conference, citations].filter(r => r.status === "rejected")) {
+            console.warn("HBI ARTSCORE PLUGIN:", data["halId_s"], result.reason);
+        }
+    }
+
+    return {
+        "conference": { "success": conference.status === "fulfilled", ...conference.value },
+        "citations": { "success": citations.status === "fulfilled", ...citations.value },
+    };
 }
 
 /*

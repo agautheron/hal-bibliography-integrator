@@ -71,6 +71,8 @@ async function genListPubli(id, type, onLoad, debug = false) {
             "journalIssn_s",
             "journalEissn_s",
             "doiId_s",
+            "conferenceTitle_s",
+            "source_s",
             // for charts plugin
             "docid",
             "producedDateY_i",

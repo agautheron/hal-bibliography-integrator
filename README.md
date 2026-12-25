@@ -97,6 +97,26 @@ Citations and journal impact come from [OpenAlex](https://openalex.org) by defau
 
 ![result](./.github/img//result_artscore.png)
 
+#### Conference papers and posters
+
+`"types"` lists the documents that get a score: `["ART", "COMM", "POSTER"]` by default. Citations are found by DOI; without a DOI, none are displayed.
+
+Scimago gives **no quartile to conference proceedings**. The badge of a conference comes from, in this order:
+
+1. `"conferences"`, your own table, from the ranking of your choice (CORE, JUFO, a list of your lab...). `source` is displayed under the badge.
+2. The SJR quartile among the 632 proceedings of Scimago 2024, all fields together. It is computed by this module, is not an official Scimago quartile, and describes a whole series: all SPIE conferences share the same one. Set `"conferenceSjr": false` to hide it.
+
+```js
+"conferences": [
+    // match: words of the conference name in HAL, or a DOI prefix. The first match wins.
+    // level (optional): 1 to 4, for the color. url (optional): link to the ranking.
+    { "match": "My Conference", "rank": "A", "level": 1, "source": "My ranking 2026", "url": "https://..." },
+    { "match": "10.1234/CONF", "rank": "B", "level": 2, "source": "My ranking 2026" },
+]
+```
+
+To update the Scimago data: `python src/plugins/artscore/data/scimago-proceedings.py "src/plugins/artscore/data/scimagojr 2024.csv"`
+
 ### Bibliographic metrics charts
 
 ![result](./.github/img//result_charts.png)

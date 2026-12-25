@@ -151,6 +151,9 @@
                 // article score plugin configuration 
                 "artscore": {
                     "scimago": {}, // optional: "HAL title": "Scimago title"
+                    "types": ["ART", "COMM", "POSTER"], // document types that get a score
+                    "conferences": [], // optional: your own conference ranking, see the README
+                    "conferenceSjr": true, // otherwise: SJR quartile among proceedings, computed by the plugin
                     "source": demo_scopus_key ? "scopus" : "openalex", // journal impact: "openalex" (default, no key) or "scopus"
                     "scopus": {
                         "apiKey": demo_scopus_key, // only needed when "source" is "scopus"

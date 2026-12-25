@@ -1,7 +1,7 @@
 import '../scss/main.scss';
 
-import { get_artdata } from './getData';
-import { display_artscore } from './displayData';
+import { get_artdata, get_confdata } from './getData';
+import { display_artscore, display_confscore } from './displayData';
 import { validate_hbi_artscore_config } from './artscore_utils';
 import { globalHBIData } from '../../../js/hbi_common';
 import { set_openalex_config } from '../../../js/hbi_openalex';
@@ -20,6 +20,15 @@ function add_artscore(data, config, debug = false) {
     display_artscore(row, artData, debug);
   }).catch(error => {
     console.error("ERROR HBI ARTSCORE: Not able to get article details", error)
+  })
+}
+
+function add_confscore(data, config, debug = false) {
+  const row = document.getElementById(`row-${data["halId_s"]}`);
+  get_confdata(data, config, debug).then(confData => {
+    display_confscore(row, confData);
+  }).catch(error => {
+    console.error("ERROR HBI ARTSCORE: Not able to get conference details", error)
   })
 }
 
@@ -64,7 +73,19 @@ export function hbi_plugin_artscore_start(hbi_config) {
   set_openalex_config(hbi_config);
 
   // Quand l’événement hbiArticleDone est envoyé, on déclenche la création des infos du plugin 
-  document.addEventListener("hbiArticleDone", () => {
-    hbi_plugin_artscore_make(hbi_config["plugins"]["artscore"], debug);
+  const config = hbi_config["plugins"]["artscore"];
+  if (config["types"].includes("ART")) {
+    document.addEventListener("hbiArticleDone", () => {
+      hbi_plugin_artscore_make(config, debug);
+    });
+  }
+
+  // Les communications et posters sont traités une fois toutes les listes chargées
+  document.addEventListener("hbiMainDone", () => {
+    for (const type of config["types"].filter(t => t !== "ART")) {
+      for (const data of globalHBIData[type] ?? []) {
+        add_confscore(data, config, debug);
+      }
+    }
   });
 }

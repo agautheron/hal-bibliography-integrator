@@ -48,13 +48,13 @@ function get(path, select) {
     return cache.get(url);
 }
 
-/* Citations of a publication: { id, cited_by_count, counts_by_year } */
+/* Citations of a publication: { id, cited_by_count, counts_by_year, primary_location } */
 export async function fetchOpenAlexWork(doi) {
     if (!doi) {
         throw new Error("No DOI for this publication");
     }
     const id = encodeURIComponent(String(doi).trim().toLowerCase()).replace(/%2F/g, "/");
-    return get(`works/doi:${id}`, "id,cited_by_count,counts_by_year");
+    return get(`works/doi:${id}`, "id,cited_by_count,counts_by_year,primary_location");
 }
 
 /* Metrics of a journal: { id, display_name, summary_stats } */

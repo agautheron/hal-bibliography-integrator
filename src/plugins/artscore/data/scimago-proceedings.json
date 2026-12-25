@@ -1,0 +1,4429 @@
+{
+ "year": 2024,
+ "proceedings": [
+  {
+   "Title": "Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+   "Issn": "10636919",
+   "SJR": "4,718",
+   "Sourceid": "24212",
+   "Position": 1
+  },
+  {
+   "Title": "Digest of Technical Papers - IEEE International Solid-State Circuits Conference",
+   "Issn": "01936530",
+   "SJR": "3,998",
+   "Sourceid": "26020",
+   "Position": 2
+  },
+  {
+   "Title": "Proceedings of the IEEE International Conference on Computer Vision",
+   "Issn": "15505499",
+   "SJR": "3,544",
+   "Sourceid": "110561",
+   "Position": 3
+  },
+  {
+   "Title": "Proceedings of the Annual ACM Symposium on Theory of Computing",
+   "Issn": "07378017",
+   "SJR": "2,889",
+   "Sourceid": "2300147402",
+   "Position": 4
+  },
+  {
+   "Title": "Proceedings of the Annual International Symposium on Microarchitecture, MICRO",
+   "Issn": "10724451",
+   "SJR": "2,229",
+   "Sourceid": "144853",
+   "Position": 5
+  },
+  {
+   "Title": "Proceedings - International Symposium on High-Performance Computer Architecture",
+   "Issn": "15300897",
+   "SJR": "2,216",
+   "Sourceid": "26108",
+   "Position": 6
+  },
+  {
+   "Title": "Proceedings - IEEE INFOCOM",
+   "Issn": "0743166X",
+   "SJR": "2,061",
+   "Sourceid": "18204",
+   "Position": 7
+  },
+  {
+   "Title": "Proceedings - IEEE Symposium on Security and Privacy",
+   "Issn": "10816011",
+   "SJR": "1,978",
+   "Sourceid": "84156",
+   "Position": 8
+  },
+  {
+   "Title": "Proceedings of the ACM SIGMOD International Conference on Management of Data",
+   "Issn": "07308078",
+   "SJR": "1,959",
+   "Sourceid": "30611",
+   "Position": 9
+  },
+  {
+   "Title": "Proceedings of the Annual ACM-SIAM Symposium on Discrete Algorithms",
+   "Issn": "15579468, 10719040",
+   "SJR": "1,930",
+   "Sourceid": "110527",
+   "Position": 10
+  },
+  {
+   "Title": "International Conference on Architectural Support for Programming Languages and Operating Systems - ASPLOS",
+   "Issn": "-",
+   "SJR": "1,928",
+   "Sourceid": "100459",
+   "Position": 11
+  },
+  {
+   "Title": "Advances in Neural Information Processing Systems",
+   "Issn": "10495258",
+   "SJR": "1,884",
+   "Sourceid": "23669",
+   "Position": 12
+  },
+  {
+   "Title": "Robotics: Science and Systems",
+   "Issn": "23307668, 2330765X",
+   "SJR": "1,712",
+   "Sourceid": "21100448299",
+   "Position": 13
+  },
+  {
+   "Title": "IEEE Symposium on VLSI Circuits, Digest of Technical Papers",
+   "Issn": "21585601, 21585636",
+   "SJR": "1,680",
+   "Sourceid": "68673",
+   "Position": 14
+  },
+  {
+   "Title": "International Conference on Information and Knowledge Management, Proceedings",
+   "Issn": "21550751",
+   "SJR": "1,596",
+   "Sourceid": "21101215011",
+   "Position": 15
+  },
+  {
+   "Title": "IEEE Radio Frequency Integrated Circuits Symposium, RFIC, Digest of Technical Papers",
+   "Issn": "10972633",
+   "SJR": "1,506",
+   "Sourceid": "65469",
+   "Position": 16
+  },
+  {
+   "Title": "Proceedings of the Custom Integrated Circuits Conference",
+   "Issn": "08865930",
+   "SJR": "1,355",
+   "Sourceid": "83444",
+   "Position": 17
+  },
+  {
+   "Title": "Proceedings - International Conference on Software Engineering",
+   "Issn": "02705257",
+   "SJR": "1,301",
+   "Sourceid": "19242",
+   "Position": 18
+  },
+  {
+   "Title": "International Conference for High Performance Computing, Networking, Storage and Analysis, SC",
+   "Issn": "21674337, 21674329",
+   "SJR": "1,214",
+   "Sourceid": "21100239652",
+   "Position": 19
+  },
+  {
+   "Title": "Proceedings of the Annual ACM Symposium on Principles of Distributed Computing",
+   "Issn": "-",
+   "SJR": "1,174",
+   "Sourceid": "94067",
+   "Position": 20
+  },
+  {
+   "Title": "Proceedings of Machine Learning Research",
+   "Issn": "26403498",
+   "SJR": "1,170",
+   "Sourceid": "21101153015",
+   "Position": 21
+  },
+  {
+   "Title": "Proceedings - International Conference on Data Engineering",
+   "Issn": "23750286, 10844627",
+   "SJR": "1,165",
+   "Sourceid": "58745",
+   "Position": 22
+  },
+  {
+   "Title": "Proceedings of the ACM Conference on Computer and Communications Security",
+   "Issn": "15437221",
+   "SJR": "1,150",
+   "Sourceid": "110362",
+   "Position": 23
+  },
+  {
+   "Title": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition Workshops",
+   "Issn": "21607516, 21607508",
+   "SJR": "1,072",
+   "Sourceid": "20100195041",
+   "Position": 24
+  },
+  {
+   "Title": "Proceedings of the ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "Issn": "15317102",
+   "SJR": "1,071",
+   "Sourceid": "90600",
+   "Position": 25
+  },
+  {
+   "Title": "Proceedings - IEEE International Conference on Robotics and Automation",
+   "Issn": "10504729",
+   "SJR": "1,070",
+   "Sourceid": "25456",
+   "Position": 26
+  },
+  {
+   "Title": "Technical Digest - International Electron Devices Meeting",
+   "Issn": "01631918",
+   "SJR": "0,987",
+   "Sourceid": "26142",
+   "Position": 27
+  },
+  {
+   "Title": "Proceedings - Symposium on Logic in Computer Science",
+   "Issn": "10436871",
+   "SJR": "0,970",
+   "Sourceid": "25562",
+   "Position": 28
+  },
+  {
+   "Title": "Digest of Technical Papers - Symposium on VLSI Technology",
+   "Issn": "21589682, 07431562",
+   "SJR": "0,913",
+   "Sourceid": "14937",
+   "Position": 29
+  },
+  {
+   "Title": "Conference on Human Factors in Computing Systems - Proceedings",
+   "Issn": "-",
+   "SJR": "0,889",
+   "Sourceid": "31473",
+   "Position": 30
+  },
+  {
+   "Title": "Proceedings - Real-Time Systems Symposium",
+   "Issn": "10528725",
+   "SJR": "0,884",
+   "Sourceid": "85329",
+   "Position": 31
+  },
+  {
+   "Title": "IJCAI International Joint Conference on Artificial Intelligence",
+   "Issn": "10450823",
+   "SJR": "0,848",
+   "Sourceid": "19400157504",
+   "Position": 32
+  },
+  {
+   "Title": "Proceedings of the Annual Meeting of the Association for Computational Linguistics",
+   "Issn": "0736587X",
+   "SJR": "0,842",
+   "Sourceid": "21101138302",
+   "Position": 33
+  },
+  {
+   "Title": "Proceedings of the IEEE Real-Time and Embedded Technology and Applications Symposium, RTAS",
+   "Issn": "15453421",
+   "SJR": "0,821",
+   "Sourceid": "145656",
+   "Position": 34
+  },
+  {
+   "Title": "Conference on Machine Translation - Proceedings",
+   "Issn": "27680983",
+   "SJR": "0,790",
+   "Sourceid": "21101154803",
+   "Position": 35
+  },
+  {
+   "Title": "Proceedings of the ACM SIGACT-SIGMOD-SIGART Symposium on Principles of Database Systems",
+   "Issn": "10556338",
+   "SJR": "0,740",
+   "Sourceid": "81474",
+   "Position": 36
+  },
+  {
+   "Title": "Proceedings - International Conference on Distributed Computing Systems",
+   "Issn": "25758411, 10636927",
+   "SJR": "0,728",
+   "Sourceid": "26104",
+   "Position": 37
+  },
+  {
+   "Title": "IEEE Wireless Communications and Networking Conference, WCNC",
+   "Issn": "15253511",
+   "SJR": "0,709",
+   "Sourceid": "145653",
+   "Position": 38
+  },
+  {
+   "Title": "Conference Proceedings - IEEE Applied Power Electronics Conference and Exposition - APEC",
+   "Issn": "10482334, 24706647",
+   "SJR": "0,685",
+   "Sourceid": "31003",
+   "Position": 39
+  },
+  {
+   "Title": "IEEE International Conference on Intelligent Robots and Systems",
+   "Issn": "21530858",
+   "SJR": "0,681",
+   "Sourceid": "66854",
+   "Position": 40
+  },
+  {
+   "Title": "Proceedings - ICASSP, IEEE International Conference on Acoustics, Speech and Signal Processing",
+   "Issn": "07367791",
+   "SJR": "0,668",
+   "Sourceid": "110544",
+   "Position": 41
+  },
+  {
+   "Title": "Proceedings - Symposium on the High Performance Interconnects, Hot Interconnects",
+   "Issn": "15504794",
+   "SJR": "0,645",
+   "Sourceid": "5000158710",
+   "Position": 42
+  },
+  {
+   "Title": "Conference Record - International Conference on Communications",
+   "Issn": "05361486",
+   "SJR": "0,638",
+   "Sourceid": "33201",
+   "Position": 43
+  },
+  {
+   "Title": "Proceedings of the International Symposium on Power Semiconductor Devices and ICs",
+   "Issn": "10636854",
+   "SJR": "0,635",
+   "Sourceid": "100147018",
+   "Position": 44
+  },
+  {
+   "Title": "Proceedings of the IEEE Workshop on Computers in Power Electronics, COMPEL",
+   "Issn": "10935142",
+   "SJR": "0,634",
+   "Sourceid": "95165",
+   "Position": 45
+  },
+  {
+   "Title": "IEEE International Symposium on Information Theory - Proceedings",
+   "Issn": "21578095",
+   "SJR": "0,630",
+   "Sourceid": "110567",
+   "Position": 46
+  },
+  {
+   "Title": "ACM/IEEE International Conference on Human-Robot Interaction",
+   "Issn": "21672148",
+   "SJR": "0,618",
+   "Sourceid": "21100236214",
+   "Position": 47
+  },
+  {
+   "Title": "Leibniz International Proceedings in Informatics, LIPIcs",
+   "Issn": "18688969",
+   "SJR": "0,616",
+   "Sourceid": "21100244929",
+   "Position": 48
+  },
+  {
+   "Title": "Proceedings of the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+   "Issn": "2154817X",
+   "SJR": "0,602",
+   "Sourceid": "21101222661",
+   "Position": 49
+  },
+  {
+   "Title": "Proceedings International Conference on Automated Planning and Scheduling, ICAPS",
+   "Issn": "23340835, 23340843",
+   "SJR": "0,601",
+   "Sourceid": "21100396641",
+   "Position": 50
+  },
+  {
+   "Title": "Proceedings of the Workshop on Algorithm Engineering and Experiments",
+   "Issn": "21640300",
+   "SJR": "0,598",
+   "Sourceid": "21100253295",
+   "Position": 51
+  },
+  {
+   "Title": "Proceedings of the International Symposium on Wireless Communication Systems",
+   "Issn": "21540217, 21540225",
+   "SJR": "0,592",
+   "Sourceid": "21100198411",
+   "Position": 52
+  },
+  {
+   "Title": "Materials Today: Proceedings",
+   "Issn": "22147853",
+   "SJR": "0,585",
+   "Sourceid": "21100370037",
+   "Position": 53
+  },
+  {
+   "Title": "Proceedings of the IEEE Sensor Array and Multichannel Signal Processing Workshop",
+   "Issn": "2151870X, 15512282",
+   "SJR": "0,579",
+   "Sourceid": "21100217219",
+   "Position": 54
+  },
+  {
+   "Title": "Proceedings - International Conference on Network Protocols, ICNP",
+   "Issn": "10921648",
+   "SJR": "0,575",
+   "Sourceid": "145223",
+   "Position": 55
+  },
+  {
+   "Title": "IEEE MTT-S International Microwave Symposium Digest",
+   "Issn": "0149645X",
+   "SJR": "0,564",
+   "Sourceid": "17280",
+   "Position": 56
+  },
+  {
+   "Title": "Proceedings - International Symposium on Software Reliability Engineering, ISSRE",
+   "Issn": "10719458",
+   "SJR": "0,556",
+   "Sourceid": "145123",
+   "Position": 57
+  },
+  {
+   "Title": "Procedia CIRP",
+   "Issn": "22128271",
+   "SJR": "0,550",
+   "Sourceid": "21100243809",
+   "Position": 58
+  },
+  {
+   "Title": "Proceedings of the IEEE Symposium on Reliable Distributed Systems",
+   "Issn": "10609857",
+   "SJR": "0,550",
+   "Sourceid": "12906",
+   "Position": 58
+  },
+  {
+   "Title": "European Solid-State Circuits Conference",
+   "Issn": "19308833",
+   "SJR": "0,545",
+   "Sourceid": "63659",
+   "Position": 60
+  },
+  {
+   "Title": "Proceedings - IEEE Global Communications Conference, GLOBECOM",
+   "Issn": "25766813, 23340983",
+   "SJR": "0,535",
+   "Sourceid": "21101199922",
+   "Position": 61
+  },
+  {
+   "Title": "IEEE/ACM International Conference on Computer-Aided Design, Digest of Technical Papers",
+   "Issn": "10923152",
+   "SJR": "0,518",
+   "Sourceid": "51882",
+   "Position": 62
+  },
+  {
+   "Title": "Proceedings of the AAAI Conference on Human Computation and Crowdsourcing, HCOMP",
+   "Issn": "27691330, 27691349",
+   "SJR": "0,513",
+   "Sourceid": "21101185422",
+   "Position": 63
+  },
+  {
+   "Title": "IEEE International Workshop on Quality of Service, IWQoS",
+   "Issn": "1548615X",
+   "SJR": "0,511",
+   "Sourceid": "6300153115",
+   "Position": 64
+  },
+  {
+   "Title": "Proceedings - AAAI Artificial Intelligence and Interactive Digital Entertainment Conference, AIIDE",
+   "Issn": "23340924, 2326909X",
+   "SJR": "0,510",
+   "Sourceid": "21101176787",
+   "Position": 65
+  },
+  {
+   "Title": "IEEE-RAS International Conference on Humanoid Robots",
+   "Issn": "21640580, 21640572",
+   "SJR": "0,506",
+   "Sourceid": "21100197357",
+   "Position": 66
+  },
+  {
+   "Title": "Proceedings - IEEE International Conference on Edge Computing",
+   "Issn": "27679918, 2767990X",
+   "SJR": "0,499",
+   "Sourceid": "21101131211",
+   "Position": 67
+  },
+  {
+   "Title": "Proceedings of the IEEE International Conference on Requirements Engineering",
+   "Issn": "23326441, 1090705X",
+   "SJR": "0,491",
+   "Sourceid": "19277",
+   "Position": 68
+  },
+  {
+   "Title": "Proceedings -Design, Automation and Test in Europe, DATE",
+   "Issn": "15301591",
+   "SJR": "0,480",
+   "Sourceid": "5400152603",
+   "Position": 69
+  },
+  {
+   "Title": "IEEE International Reliability Physics Symposium Proceedings",
+   "Issn": "15417026",
+   "SJR": "0,477",
+   "Sourceid": "700147302",
+   "Position": 70
+  },
+  {
+   "Title": "Parallel Architectures and Compilation Techniques - Conference Proceedings, PACT",
+   "Issn": "1089795X",
+   "SJR": "0,477",
+   "Sourceid": "26125",
+   "Position": 70
+  },
+  {
+   "Title": "Procedia Computer Science",
+   "Issn": "18770509",
+   "SJR": "0,471",
+   "Sourceid": "19700182801",
+   "Position": 72
+  },
+  {
+   "Title": "Proceedings of the Annual International Conference on Mobile Computing and Networking, MOBICOM",
+   "Issn": "15435679",
+   "SJR": "0,460",
+   "Sourceid": "21101235561",
+   "Position": 73
+  },
+  {
+   "Title": "IEEE International Test Conference (TC)",
+   "Issn": "10893539",
+   "SJR": "0,452",
+   "Sourceid": "25589",
+   "Position": 74
+  },
+  {
+   "Title": "Proceedings - IEEE International Conference on Multimedia and Expo",
+   "Issn": "1945788X, 19457871",
+   "SJR": "0,451",
+   "Sourceid": "20300195058",
+   "Position": 75
+  },
+  {
+   "Title": "International Symposium on Empirical Software Engineering and Measurement",
+   "Issn": "19493770, 19493789",
+   "SJR": "0,445",
+   "Sourceid": "21100199538",
+   "Position": 76
+  },
+  {
+   "Title": "Proceedings of the International Conference on Application-Specific Systems, Architectures and Processors",
+   "Issn": "2160052X, 21600511",
+   "SJR": "0,444",
+   "Sourceid": "32211",
+   "Position": 77
+  },
+  {
+   "Title": "Proceedings - Symposium on Computer Arithmetic",
+   "Issn": "25762265, 10636889",
+   "SJR": "0,443",
+   "Sourceid": "74910",
+   "Position": 78
+  },
+  {
+   "Title": "Proceedings - Electronic Components and Technology Conference",
+   "Issn": "05695503",
+   "SJR": "0,442",
+   "Sourceid": "39140",
+   "Position": 79
+  },
+  {
+   "Title": "Proceedings of the IEEE Conference on Decision and Control",
+   "Issn": "25762370, 07431546",
+   "SJR": "0,441",
+   "Sourceid": "87424",
+   "Position": 80
+  },
+  {
+   "Title": "Proceedings of the American Control Conference",
+   "Issn": "07431619",
+   "SJR": "0,439",
+   "Sourceid": "18692",
+   "Position": 81
+  },
+  {
+   "Title": "Annual IEEE Communications Society Conference on Sensor, Mesh and Ad Hoc Communications and Networks workshops",
+   "Issn": "21555486, 21555494",
+   "SJR": "0,431",
+   "Sourceid": "21100218359",
+   "Position": 82
+  },
+  {
+   "Title": "Proceedings of the IEEE VLSI Test Symposium",
+   "Issn": "23751053",
+   "SJR": "0,430",
+   "Sourceid": "14939",
+   "Position": 83
+  },
+  {
+   "Title": "Proceedings - IEEE International Conference on Computer Design: VLSI in Computers and Processors",
+   "Issn": "10636404",
+   "SJR": "0,427",
+   "Sourceid": "26669",
+   "Position": 84
+  },
+  {
+   "Title": "IEEE National Radar Conference - Proceedings",
+   "Issn": "10975659",
+   "SJR": "0,422",
+   "Sourceid": "110583",
+   "Position": 85
+  },
+  {
+   "Title": "Proceedings of the International Conference on Knowledge Representation and Reasoning",
+   "Issn": "23341025, 23341033",
+   "SJR": "0,422",
+   "Sourceid": "21101039623",
+   "Position": 85
+  },
+  {
+   "Title": "Physics Education Research Conference Proceedings",
+   "Issn": "15399028, 23772379",
+   "SJR": "0,408",
+   "Sourceid": "21100898756",
+   "Position": 87
+  },
+  {
+   "Title": "IEEE Vehicular Technology Conference",
+   "Issn": "07400551",
+   "SJR": "0,407",
+   "Sourceid": "23922",
+   "Position": 88
+  },
+  {
+   "Title": "IEEE Aerospace Conference Proceedings",
+   "Issn": "1095323X",
+   "SJR": "0,400",
+   "Sourceid": "75113",
+   "Position": 89
+  },
+  {
+   "Title": "Proceedings - International Conference on Computational Linguistics, COLING",
+   "Issn": "29512093",
+   "SJR": "0,397",
+   "Sourceid": "21101167500",
+   "Position": 90
+  },
+  {
+   "Title": "Proceedings of the International Joint Conference on Autonomous Agents and Multiagent Systems, AAMAS",
+   "Issn": "15488403, 15582914",
+   "SJR": "0,386",
+   "Sourceid": "21100310020",
+   "Position": 91
+  },
+  {
+   "Title": "Proceedings - IEEE Consumer Communications and Networking Conference, CCNC",
+   "Issn": "23319860",
+   "SJR": "0,382",
+   "Sourceid": "21101100718",
+   "Position": 92
+  },
+  {
+   "Title": "Annual Conference on Innovation and Technology in Computer Science Education, ITiCSE",
+   "Issn": "1942647X",
+   "SJR": "0,381",
+   "Sourceid": "21100197182",
+   "Position": 93
+  },
+  {
+   "Title": "IEEE International Conference on Cloud Computing, CLOUD",
+   "Issn": "21596182, 21596190",
+   "SJR": "0,378",
+   "Sourceid": "21100291859",
+   "Position": 94
+  },
+  {
+   "Title": "Proceedings - International Conference on Computer Communications and Networks, ICCCN",
+   "Issn": "10952055",
+   "SJR": "0,378",
+   "Sourceid": "145205",
+   "Position": 94
+  },
+  {
+   "Title": "IEEE Vehicular Networking Conference, VNC",
+   "Issn": "21579865, 21579857",
+   "SJR": "0,376",
+   "Sourceid": "21100198458",
+   "Position": 96
+  },
+  {
+   "Title": "Proceedings - IEEE International Conference on Cluster Computing, ICCC",
+   "Issn": "15525244",
+   "SJR": "0,374",
+   "Sourceid": "145419",
+   "Position": 97
+  },
+  {
+   "Title": "Proceedings - International Conference on Pattern Recognition",
+   "Issn": "10514651",
+   "SJR": "0,372",
+   "Sourceid": "24282",
+   "Position": 98
+  },
+  {
+   "Title": "Proceedings - International Conference on Image Processing, ICIP",
+   "Issn": "15224880",
+   "SJR": "0,368",
+   "Sourceid": "144684",
+   "Position": 99
+  },
+  {
+   "Title": "Advances in Database Technology - EDBT",
+   "Issn": "23672005",
+   "SJR": "0,365",
+   "Sourceid": "21100858680",
+   "Position": 100
+  },
+  {
+   "Title": "EURALEX Proceedings",
+   "Issn": "25217100",
+   "SJR": "0,363",
+   "Sourceid": "21100893623",
+   "Position": 101
+  },
+  {
+   "Title": "Proceedings - IEEE Military Communications Conference",
+   "Issn": "21557578",
+   "SJR": "0,363",
+   "Sourceid": "87683",
+   "Position": 101
+  },
+  {
+   "Title": "Proceedings - International Symposium on Wearable Computers, ISWC",
+   "Issn": "15504816",
+   "SJR": "0,363",
+   "Sourceid": "145297",
+   "Position": 101
+  },
+  {
+   "Title": "Proceedings of the International Technical Meeting of The Institute of Navigation, ITM",
+   "Issn": "23303662, 23303646",
+   "SJR": "0,362",
+   "Sourceid": "21101134504",
+   "Position": 104
+  },
+  {
+   "Title": "Proceedings of Electronic Lexicography in the 21st Century Conference",
+   "Issn": "25335626",
+   "SJR": "0,361",
+   "Sourceid": "21100936369",
+   "Position": 105
+  },
+  {
+   "Title": "ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences",
+   "Issn": "21949042, 21949050",
+   "SJR": "0,355",
+   "Sourceid": "21100830113",
+   "Position": 106
+  },
+  {
+   "Title": "AIAA/IEEE Digital Avionics Systems Conference - Proceedings",
+   "Issn": "21557195",
+   "SJR": "0,351",
+   "Sourceid": "110368",
+   "Position": 107
+  },
+  {
+   "Title": "Proceedings of the ACM SIGCOMM Internet Measurement Conference, IMC",
+   "Issn": "21503761",
+   "SJR": "0,351",
+   "Sourceid": "21101264424",
+   "Position": 107
+  },
+  {
+   "Title": "IEEE Haptics Symposium, HAPTICS",
+   "Issn": "23247347, 23247355",
+   "SJR": "0,350",
+   "Sourceid": "21100307481",
+   "Position": 109
+  },
+  {
+   "Title": "Proceedings - IEEE International Symposium on Defect and Fault Tolerance in VLSI and Nanotechnology Systems, DFT",
+   "Issn": "25761501, 2765933X",
+   "SJR": "0,350",
+   "Sourceid": "21101123252",
+   "Position": 109
+  },
+  {
+   "Title": "Proceedings of the International Joint Conference on Neural Networks",
+   "Issn": "-",
+   "SJR": "0,349",
+   "Sourceid": "96537",
+   "Position": 111
+  },
+  {
+   "Title": "High-Performance Graphics - ACM SIGGRAPH / Eurographics Symposium Proceedings, HPG",
+   "Issn": "20798687, 20798679",
+   "SJR": "0,339",
+   "Sourceid": "21100877174",
+   "Position": 112
+  },
+  {
+   "Title": "Conference Record of the Asilomar Conference on Signals, Systems and Computers",
+   "Issn": "10586393",
+   "SJR": "0,337",
+   "Sourceid": "12222",
+   "Position": 113
+  },
+  {
+   "Title": "IEEE International Conference on Emerging Technologies and Factory Automation, ETFA",
+   "Issn": "19460759, 19460740",
+   "SJR": "0,335",
+   "Sourceid": "21100275520",
+   "Position": 114
+  },
+  {
+   "Title": "IEEE Conference on Computatonal Intelligence and Games, CIG",
+   "Issn": "23254289, 23254270",
+   "SJR": "0,333",
+   "Sourceid": "21100283373",
+   "Position": 115
+  },
+  {
+   "Title": "IEEE International Conference on High Performance Switching and Routing, HPSR",
+   "Issn": "23255609, 23255595",
+   "SJR": "0,333",
+   "Sourceid": "21100269622",
+   "Position": 115
+  },
+  {
+   "Title": "IFAC-PapersOnLine",
+   "Issn": "24058963, 24058971",
+   "SJR": "0,328",
+   "Sourceid": "21100456158",
+   "Position": 117
+  },
+  {
+   "Title": "Integrated Communications, Navigation and Surveillance Conference, ICNS",
+   "Issn": "21554951, 21554943",
+   "SJR": "0,327",
+   "Sourceid": "21100255708",
+   "Position": 118
+  },
+  {
+   "Title": "Proceedings - SPE Symposium on Improved Oil Recovery",
+   "Issn": "02717026",
+   "SJR": "0,327",
+   "Sourceid": "94730",
+   "Position": 118
+  },
+  {
+   "Title": "Electronic Proceedings in Theoretical Computer Science, EPTCS",
+   "Issn": "20752180",
+   "SJR": "0,326",
+   "Sourceid": "21100244944",
+   "Position": 120
+  },
+  {
+   "Title": "IEEE Power and Energy Society General Meeting",
+   "Issn": "19449933, 19449925",
+   "SJR": "0,325",
+   "Sourceid": "20600195623",
+   "Position": 121
+  },
+  {
+   "Title": "Proceedings of the IEEE Symposium on Computer-Based Medical Systems",
+   "Issn": "10637125",
+   "SJR": "0,325",
+   "Sourceid": "23681",
+   "Position": 121
+  },
+  {
+   "Title": "IEEE Global Engineering Education Conference, EDUCON",
+   "Issn": "21659559, 21659567",
+   "SJR": "0,321",
+   "Sourceid": "21100206205",
+   "Position": 123
+  },
+  {
+   "Title": "Proceedings - IEEE Computer Society's Annual International Symposium on Modeling, Analysis, and Simulation of Computer and Telecommunications Systems, MASCOTS",
+   "Issn": "15267539",
+   "SJR": "0,320",
+   "Sourceid": "145121",
+   "Position": 124
+  },
+  {
+   "Title": "Proceedings of The International Symposium on Multiple-Valued Logic",
+   "Issn": "0195623X",
+   "SJR": "0,319",
+   "Sourceid": "26694",
+   "Position": 125
+  },
+  {
+   "Title": "International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences - ISPRS Archives",
+   "Issn": "16821750",
+   "SJR": "0,311",
+   "Sourceid": "21100248929",
+   "Position": 126
+  },
+  {
+   "Title": "Proceedings - IEEE International Symposium on Circuits and Systems",
+   "Issn": "02714310",
+   "SJR": "0,311",
+   "Sourceid": "56190",
+   "Position": 126
+  },
+  {
+   "Title": "Proceedings - IEEE International Conference on Mobile Data Management",
+   "Issn": "15516245",
+   "SJR": "0,310",
+   "Sourceid": "5000158507",
+   "Position": 128
+  },
+  {
+   "Title": "Procedia Structural Integrity",
+   "Issn": "24523216",
+   "SJR": "0,307",
+   "Sourceid": "21100904201",
+   "Position": 129
+  },
+  {
+   "Title": "Proceedings of the IEEE Power Engineering Society Transmission and Distribution Conference",
+   "Issn": "21608563, 21608555",
+   "SJR": "0,307",
+   "Sourceid": "87075",
+   "Position": 129
+  },
+  {
+   "Title": "European Signal Processing Conference",
+   "Issn": "22195491",
+   "SJR": "0,305",
+   "Sourceid": "21100204301",
+   "Position": 131
+  },
+  {
+   "Title": "Proceedings of the International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks, WiOpt",
+   "Issn": "26903342, 26903334",
+   "SJR": "0,305",
+   "Sourceid": "21101200922",
+   "Position": 131
+  },
+  {
+   "Title": "Transportation Research Procedia",
+   "Issn": "23521457, 23521465",
+   "SJR": "0,305",
+   "Sourceid": "21100448300",
+   "Position": 131
+  },
+  {
+   "Title": "IEEE Radio and Wireless Symposium, RWS",
+   "Issn": "21642974, 21642958",
+   "SJR": "0,304",
+   "Sourceid": "21100238651",
+   "Position": 134
+  },
+  {
+   "Title": "Record of Conference Papers - Annual Petroleum and Chemical Industry Conference",
+   "Issn": "00903507",
+   "SJR": "0,304",
+   "Sourceid": "87615",
+   "Position": 134
+  },
+  {
+   "Title": "Proceedings of the International Symposium on Automation and Robotics in Construction",
+   "Issn": "24135844",
+   "SJR": "0,302",
+   "Sourceid": "21101083166",
+   "Position": 136
+  },
+  {
+   "Title": "IEEE Green Technologies Conference",
+   "Issn": "21665478",
+   "SJR": "0,301",
+   "Sourceid": "21100258634",
+   "Position": 137
+  },
+  {
+   "Title": "Proceedings of the Design Society",
+   "Issn": "2732527X",
+   "SJR": "0,301",
+   "Sourceid": "21101062800",
+   "Position": 137
+  },
+  {
+   "Title": "IEEE International Conference on Automation Science and Engineering",
+   "Issn": "21618089, 21618070",
+   "SJR": "0,300",
+   "Sourceid": "20500195424",
+   "Position": 139
+  },
+  {
+   "Title": "IEEE Workshop on Statistical Signal Processing Proceedings",
+   "Issn": "23730803, 26933551",
+   "SJR": "0,300",
+   "Sourceid": "76112",
+   "Position": 139
+  },
+  {
+   "Title": "Proceedings of the Data Compression Conference",
+   "Issn": "10680314",
+   "SJR": "0,299",
+   "Sourceid": "13706",
+   "Position": 141
+  },
+  {
+   "Title": "IEEE Workshop on Signal Processing Systems, SiPS: Design and Implementation",
+   "Issn": "15206130",
+   "SJR": "0,296",
+   "Sourceid": "26058",
+   "Position": 142
+  },
+  {
+   "Title": "Proceedings - International Symposium on Asynchronous Circuits and Systems",
+   "Issn": "26431483, 26431394",
+   "SJR": "0,296",
+   "Sourceid": "21101178641",
+   "Position": 142
+  },
+  {
+   "Title": "Proceedings of International Conference on Applied Innovation in IT",
+   "Issn": "21998876",
+   "SJR": "0,294",
+   "Sourceid": "21100901570",
+   "Position": 144
+  },
+  {
+   "Title": "IEEE IAS Electrical Safety Workshop",
+   "Issn": "23263288, 2326330X",
+   "SJR": "0,293",
+   "Sourceid": "21100300689",
+   "Position": 145
+  },
+  {
+   "Title": "Proceedings of the European Test Workshop",
+   "Issn": "15301877, 15581780",
+   "SJR": "0,293",
+   "Sourceid": "21100395950",
+   "Position": 145
+  },
+  {
+   "Title": "International Conference on Information Networking",
+   "Issn": "19767684",
+   "SJR": "0,291",
+   "Sourceid": "21100201906",
+   "Position": 147
+  },
+  {
+   "Title": "Forum on Specification and Design Languages",
+   "Issn": "16369874",
+   "SJR": "0,290",
+   "Sourceid": "20600195637",
+   "Position": 148
+  },
+  {
+   "Title": "Annual International Conference of the IEEE Engineering in Medicine and Biology - Proceedings",
+   "Issn": "05891019",
+   "SJR": "0,289",
+   "Sourceid": "34202",
+   "Position": 149
+  },
+  {
+   "Title": "IEEE International Conference on Software Quality, Reliability and Security, QRS",
+   "Issn": "26939177",
+   "SJR": "0,289",
+   "Sourceid": "21101131203",
+   "Position": 149
+  },
+  {
+   "Title": "Proceedings - European Workshop on Visual Information Processing, EUVIP",
+   "Issn": "24718963",
+   "SJR": "0,289",
+   "Sourceid": "21100901146",
+   "Position": 149
+  },
+  {
+   "Title": "IEEE International Conference on Multisensor Fusion and Integration for Intelligent Systems",
+   "Issn": "2835947X, 27679357",
+   "SJR": "0,284",
+   "Sourceid": "94992",
+   "Position": 152
+  },
+  {
+   "Title": "International Conference on Wireless and Mobile Computing, Networking and Communications",
+   "Issn": "21619646, 21619654",
+   "SJR": "0,284",
+   "Sourceid": "21000195607",
+   "Position": 152
+  },
+  {
+   "Title": "Proceedings - International Symposium on Quality Electronic Design, ISQED",
+   "Issn": "19483287, 19483295",
+   "SJR": "0,284",
+   "Sourceid": "21100205716",
+   "Position": 152
+  },
+  {
+   "Title": "Proceedings of IEEE Computer Society Annual Symposium on VLSI, ISVLSI",
+   "Issn": "21593469, 21593477",
+   "SJR": "0,283",
+   "Sourceid": "21100286357",
+   "Position": 155
+  },
+  {
+   "Title": "Proceedings of the International Conference on New Interfaces for Musical Expression",
+   "Issn": "22204792, 22204806",
+   "SJR": "0,283",
+   "Sourceid": "21101132207",
+   "Position": 155
+  },
+  {
+   "Title": "Proceedings International Radar Symposium",
+   "Issn": "21555753, 21555745",
+   "SJR": "0,282",
+   "Sourceid": "21100215175",
+   "Position": 157
+  },
+  {
+   "Title": "Proceedings - Annual Reliability and Maintainability Symposium",
+   "Issn": "0149144X",
+   "SJR": "0,281",
+   "Sourceid": "19126",
+   "Position": 158
+  },
+  {
+   "Title": "Proceedings of IEEE Workshop on Advanced Robotics and its Social Impacts, ARSO",
+   "Issn": "21627576, 21627568",
+   "SJR": "0,274",
+   "Sourceid": "21100220409",
+   "Position": 159
+  },
+  {
+   "Title": "IEEE International Workshop on Machine Learning for Signal Processing, MLSP",
+   "Issn": "21610363, 21610371",
+   "SJR": "0,272",
+   "Sourceid": "21100222921",
+   "Position": 160
+  },
+  {
+   "Title": "International Conference on Cyber Conflict, CYCON",
+   "Issn": "23255374, 23255366",
+   "SJR": "0,272",
+   "Sourceid": "21100324438",
+   "Position": 160
+  },
+  {
+   "Title": "Proceedings of Symposia in Applied Mathematics",
+   "Issn": "01607634, 23247088",
+   "SJR": "0,272",
+   "Sourceid": "24679",
+   "Position": 160
+  },
+  {
+   "Title": "International Winter Conference on Brain-Computer Interface, BCI",
+   "Issn": "25727672",
+   "SJR": "0,271",
+   "Sourceid": "21101131208",
+   "Position": 163
+  },
+  {
+   "Title": "Proceedings of the International Conference on Digital Audio Effects, DAFx",
+   "Issn": "24136700, 24136689",
+   "SJR": "0,271",
+   "Sourceid": "21101106370",
+   "Position": 163
+  },
+  {
+   "Title": "Proceedings - International Symposium on Computers and Communications",
+   "Issn": "15301346",
+   "SJR": "0,267",
+   "Sourceid": "18707",
+   "Position": 165
+  },
+  {
+   "Title": "University Library at a New Stage of Social Communications Development. Conference Proceedings",
+   "Issn": "27070476",
+   "SJR": "0,267",
+   "Sourceid": "21101076301",
+   "Position": 165
+  },
+  {
+   "Title": "Proceedings of the IEEE International Conference on Micro Electro Mechanical Systems (MEMS)",
+   "Issn": "10846999",
+   "SJR": "0,266",
+   "Sourceid": "17989",
+   "Position": 167
+  },
+  {
+   "Title": "Device Research Conference - Conference Digest, DRC",
+   "Issn": "15483770",
+   "SJR": "0,264",
+   "Sourceid": "145234",
+   "Position": 168
+  },
+  {
+   "Title": "International Conference on Advanced Communication Technology, ICACT",
+   "Issn": "17389445",
+   "SJR": "0,264",
+   "Sourceid": "6400153139",
+   "Position": 168
+  },
+  {
+   "Title": "Conference Record - IAS Annual Meeting (IEEE Industry Applications Society)",
+   "Issn": "01972618",
+   "SJR": "0,263",
+   "Sourceid": "17898",
+   "Position": 170
+  },
+  {
+   "Title": "IEEE International Workshop on Computer Aided Modeling and Design of Communication Links and Networks, CAMAD",
+   "Issn": "23784873",
+   "SJR": "0,263",
+   "Sourceid": "21100809799",
+   "Position": 170
+  },
+  {
+   "Title": "International Geoscience and Remote Sensing Symposium (IGARSS)",
+   "Issn": "-",
+   "SJR": "0,263",
+   "Sourceid": "82000",
+   "Position": 170
+  },
+  {
+   "Title": "IEEE Pacific Visualization Symposium",
+   "Issn": "21658765, 21658773",
+   "SJR": "0,262",
+   "Sourceid": "21100269632",
+   "Position": 173
+  },
+  {
+   "Title": "Proceedings of the IEEE Radar Conference",
+   "Issn": "10975764, 23755318",
+   "SJR": "0,262",
+   "Sourceid": "21101131201",
+   "Position": 173
+  },
+  {
+   "Title": "Proceedings of the Human Factors and Ergonomics Society",
+   "Issn": "10711813",
+   "SJR": "0,260",
+   "Sourceid": "29757",
+   "Position": 175
+  },
+  {
+   "Title": "International Conference on Human System Interaction, HSI",
+   "Issn": "21582246, 21582254",
+   "SJR": "0,259",
+   "Sourceid": "21100239837",
+   "Position": 176
+  },
+  {
+   "Title": "International IEEE/EMBS Conference on Neural Engineering, NER",
+   "Issn": "19483554, 19483546",
+   "SJR": "0,259",
+   "Sourceid": "21100291854",
+   "Position": 176
+  },
+  {
+   "Title": "Proceedings - Winter Simulation Conference",
+   "Issn": "08917736",
+   "SJR": "0,259",
+   "Sourceid": "145228",
+   "Position": 176
+  },
+  {
+   "Title": "Conference Record - IEEE Instrumentation and Measurement Technology Conference",
+   "Issn": "10915281",
+   "SJR": "0,258",
+   "Sourceid": "15045",
+   "Position": 179
+  },
+  {
+   "Title": "IEEE International Conference on Industrial Informatics (INDIN)",
+   "Issn": "19354576",
+   "SJR": "0,257",
+   "Sourceid": "10900153316",
+   "Position": 180
+  },
+  {
+   "Title": "IEEE International Conference on Fuzzy Systems",
+   "Issn": "10987584",
+   "SJR": "0,254",
+   "Sourceid": "110565",
+   "Position": 181
+  },
+  {
+   "Title": "Electrical Contacts, Proceedings of the Annual Holm Conference on Electrical Contacts",
+   "Issn": "03614395",
+   "SJR": "0,253",
+   "Sourceid": "96562",
+   "Position": 182
+  },
+  {
+   "Title": "The International Symposium on Combinatorial Search",
+   "Issn": "28329171, 28329163",
+   "SJR": "0,253",
+   "Sourceid": "21101194134",
+   "Position": 182
+  },
+  {
+   "Title": "International Conference on the European Energy Market, EEM",
+   "Issn": "21654077, 21654093",
+   "SJR": "0,252",
+   "Sourceid": "21100278101",
+   "Position": 184
+  },
+  {
+   "Title": "International Congress on Ultra Modern Telecommunications and Control Systems and Workshops",
+   "Issn": "21570221, 2157023X",
+   "SJR": "0,251",
+   "Sourceid": "21100197325",
+   "Position": 185
+  },
+  {
+   "Title": "Proceedings of IEEE Symposium on Visual Languages and Human-Centric Computing, VL/HCC",
+   "Issn": "19436106, 19436092",
+   "SJR": "0,251",
+   "Sourceid": "21100223148",
+   "Position": 185
+  },
+  {
+   "Title": "Wireless Telecommunications Symposium",
+   "Issn": "19345070",
+   "SJR": "0,251",
+   "Sourceid": "21100216940",
+   "Position": 185
+  },
+  {
+   "Title": "Proceedings of International Conference on Service Science, ICSS",
+   "Issn": "21653828, 21653836",
+   "SJR": "0,250",
+   "Sourceid": "21100255324",
+   "Position": 188
+  },
+  {
+   "Title": "International Association of Geodesy Symposia",
+   "Issn": "21979359, 09399585",
+   "SJR": "0,249",
+   "Sourceid": "21100258405",
+   "Position": 189
+  },
+  {
+   "Title": "eCrime Researchers Summit, eCrime",
+   "Issn": "21591245, 21591237",
+   "SJR": "0,249",
+   "Sourceid": "21100199555",
+   "Position": 189
+  },
+  {
+   "Title": "Proceedings - Linear Accelerator Conference, LINAC",
+   "Issn": "22260366",
+   "SJR": "0,247",
+   "Sourceid": "21101177457",
+   "Position": 191
+  },
+  {
+   "Title": "Conference Record of the IEEE Photovoltaic Specialists Conference",
+   "Issn": "01608371",
+   "SJR": "0,246",
+   "Sourceid": "17298",
+   "Position": 192
+  },
+  {
+   "Title": "Digital Presentation and Preservation of Cultural and Scientific Heritage",
+   "Issn": "25350366, 13144006",
+   "SJR": "0,243",
+   "Sourceid": "21100901947",
+   "Position": 193
+  },
+  {
+   "Title": "Proceedings of the IEEE International Conference on Properties and Applications of Dielectric Materials",
+   "Issn": "-",
+   "SJR": "0,242",
+   "Sourceid": "90640",
+   "Position": 194
+  },
+  {
+   "Title": "Digest of Technical Papers - IEEE International Conference on Consumer Electronics",
+   "Issn": "0747668X, 21591423",
+   "SJR": "0,240",
+   "Sourceid": "26010",
+   "Position": 195
+  },
+  {
+   "Title": "Proceedings of the IEEE RAS and EMBS International Conference on Biomedical Robotics and Biomechatronics",
+   "Issn": "21551774",
+   "SJR": "0,240",
+   "Sourceid": "21100217639",
+   "Position": 195
+  },
+  {
+   "Title": "Conference proceedings International Research Council on the Biomechanics of Injury, IRCOBI",
+   "Issn": "22353151",
+   "SJR": "0,239",
+   "Sourceid": "21100888800",
+   "Position": 197
+  },
+  {
+   "Title": "Digest of Technical Papers - SID International Symposium",
+   "Issn": "0097966X, 21680159",
+   "SJR": "0,238",
+   "Sourceid": "3300147403",
+   "Position": 198
+  },
+  {
+   "Title": "IEEE International Conference on Data Mining Workshops, ICDMW",
+   "Issn": "23759232, 23759259",
+   "SJR": "0,238",
+   "Sourceid": "21100398701",
+   "Position": 198
+  },
+  {
+   "Title": "Proceedings of IEEE Pacific Rim International Symposium on Dependable Computing, PRDC",
+   "Issn": "15410110",
+   "SJR": "0,238",
+   "Sourceid": "21100198514",
+   "Position": 198
+  },
+  {
+   "Title": "Proceedings of the International Florida Artificial Intelligence Research Society Conference, FLAIRS",
+   "Issn": "23340754, 23340762",
+   "SJR": "0,237",
+   "Sourceid": "21101090643",
+   "Position": 201
+  },
+  {
+   "Title": "Transactions - Geothermal Resources Council",
+   "Issn": "01935933",
+   "SJR": "0,237",
+   "Sourceid": "110646",
+   "Position": 201
+  },
+  {
+   "Title": "Proceedings of the Annual Hawaii International Conference on System Sciences",
+   "Issn": "15301605",
+   "SJR": "0,235",
+   "Sourceid": "145755",
+   "Position": 203
+  },
+  {
+   "Title": "Proceedings of the European Conference on Computing in Construction",
+   "Issn": "26841150",
+   "SJR": "0,231",
+   "Sourceid": "21101186978",
+   "Position": 204
+  },
+  {
+   "Title": "Annals of DAAAM and Proceedings of the International DAAAM Symposium",
+   "Issn": "17269679",
+   "SJR": "0,229",
+   "Sourceid": "21100297597",
+   "Position": 205
+  },
+  {
+   "Title": "Conference Proceedings - IEEE International Conference on Systems, Man and Cybernetics",
+   "Issn": "1062922X",
+   "SJR": "0,228",
+   "Sourceid": "145097",
+   "Position": 206
+  },
+  {
+   "Title": "Proceedings of the IEEE/CPMT International Electronics Manufacturing Technology (IEMT) Symposium",
+   "Issn": "10898190",
+   "SJR": "0,228",
+   "Sourceid": "25994",
+   "Position": 206
+  },
+  {
+   "Title": "International Conference on Ubiquitous and Future Networks, ICUFN",
+   "Issn": "21658536, 21658528",
+   "SJR": "0,227",
+   "Sourceid": "21100278106",
+   "Position": 208
+  },
+  {
+   "Title": "InterCarto, InterGIS",
+   "Issn": "24149209, 24149179",
+   "SJR": "0,226",
+   "Sourceid": "21100935202",
+   "Position": 209
+  },
+  {
+   "Title": "International System on Chip Conference",
+   "Issn": "21641676, 21641706",
+   "SJR": "0,226",
+   "Sourceid": "21000195610",
+   "Position": 209
+  },
+  {
+   "Title": "International Conference on Cloud Computing and Services Science, CLOSER - Proceedings",
+   "Issn": "21845042",
+   "SJR": "0,225",
+   "Sourceid": "21101107943",
+   "Position": 211
+  },
+  {
+   "Title": "International Symposium on Wireless Personal Multimedia Communications, WPMC",
+   "Issn": "13476890",
+   "SJR": "0,225",
+   "Sourceid": "21100228529",
+   "Position": 211
+  },
+  {
+   "Title": "Proceedings - IEEE Computer Society's International Computer Software and Applications Conference",
+   "Issn": "07303157",
+   "SJR": "0,225",
+   "Sourceid": "18705",
+   "Position": 211
+  },
+  {
+   "Title": "SAE Technical Papers",
+   "Issn": "26883627, 01487191",
+   "SJR": "0,225",
+   "Sourceid": "21100239259",
+   "Position": 211
+  },
+  {
+   "Title": "IEEE International Professional Communication Conference",
+   "Issn": "2158091X",
+   "SJR": "0,224",
+   "Sourceid": "110577",
+   "Position": 215
+  },
+  {
+   "Title": "Computational Linguistics in the Netherlands Journal",
+   "Issn": "22114009",
+   "SJR": "0,223",
+   "Sourceid": "21100229835",
+   "Position": 216
+  },
+  {
+   "Title": "European Solid-State Device Research Conference",
+   "Issn": "23786558, 19308876",
+   "SJR": "0,223",
+   "Sourceid": "20600195636",
+   "Position": 216
+  },
+  {
+   "Title": "IEEE International Symposium on Semiconductor Manufacturing Conference Proceedings",
+   "Issn": "1523553X, 10788743",
+   "SJR": "0,223",
+   "Sourceid": "17315",
+   "Position": 216
+  },
+  {
+   "Title": "Proceedings of Meetings on Acoustics",
+   "Issn": "1939800X",
+   "SJR": "0,223",
+   "Sourceid": "21100215110",
+   "Position": 216
+  },
+  {
+   "Title": "IS and T International Symposium on Electronic Imaging Science and Technology",
+   "Issn": "24701173",
+   "SJR": "0,222",
+   "Sourceid": "21100846961",
+   "Position": 220
+  },
+  {
+   "Title": "SPE Annual Technical Conference Proceedings",
+   "Issn": "26386712",
+   "SJR": "0,222",
+   "Sourceid": "61068",
+   "Position": 220
+  },
+  {
+   "Title": "IEEE/IFIP International Conference on VLSI and System-on-Chip, VLSI-SoC",
+   "Issn": "23248432, 23248440",
+   "SJR": "0,221",
+   "Sourceid": "21100307476",
+   "Position": 222
+  },
+  {
+   "Title": "Midwest Symposium on Circuits and Systems",
+   "Issn": "15483746",
+   "SJR": "0,220",
+   "Sourceid": "26047",
+   "Position": 223
+  },
+  {
+   "Title": "Proceedings of IEEE International Conference on Signal Processing,Computing and Control",
+   "Issn": "26438615",
+   "SJR": "0,220",
+   "Sourceid": "21100984136",
+   "Position": 223
+  },
+  {
+   "Title": "Proceedings of the International Conference Computational Linguistics in Bulgaria",
+   "Issn": "23675578, 23675675",
+   "SJR": "0,220",
+   "Sourceid": "21101056435",
+   "Position": 223
+  },
+  {
+   "Title": "Bulletin of the International Dairy Federation",
+   "Issn": "02598434",
+   "SJR": "0,219",
+   "Sourceid": "21100307486",
+   "Position": 226
+  },
+  {
+   "Title": "Proceedings of IEEE Sensors",
+   "Issn": "19300395",
+   "SJR": "0,219",
+   "Sourceid": "74882",
+   "Position": 226
+  },
+  {
+   "Title": "Proceedings of the IEEE International Conference on Industrial Technology",
+   "Issn": "26432978, 26410184",
+   "SJR": "0,219",
+   "Sourceid": "84128",
+   "Position": 226
+  },
+  {
+   "Title": "International Conference on ICT Convergence",
+   "Issn": "21621241, 21621233",
+   "SJR": "0,218",
+   "Sourceid": "21100226431",
+   "Position": 229
+  },
+  {
+   "Title": "Proceedings of International Conference on Harmonics and Quality of Power, ICHQP",
+   "Issn": "21640610, 15406008",
+   "SJR": "0,218",
+   "Sourceid": "21100228510",
+   "Position": 229
+  },
+  {
+   "Title": "Oceans Conference Record (IEEE)",
+   "Issn": "01977385",
+   "SJR": "0,217",
+   "Sourceid": "13654",
+   "Position": 231
+  },
+  {
+   "Title": "American Society of Mechanical Engineers, Pressure Vessels and Piping Division (Publication) PVP",
+   "Issn": "0277027X",
+   "SJR": "0,216",
+   "Sourceid": "19903",
+   "Position": 232
+  },
+  {
+   "Title": "IEEE International Symposium on Industrial Electronics",
+   "Issn": "21635145, 21635137",
+   "SJR": "0,216",
+   "Sourceid": "85690",
+   "Position": 232
+  },
+  {
+   "Title": "IEEE International Symposium on Broadband Multimedia Systems and Broadcasting, BMSB",
+   "Issn": "21555052, 21555044",
+   "SJR": "0,215",
+   "Sourceid": "21100218013",
+   "Position": 234
+  },
+  {
+   "Title": "IOP Conference Series: Earth and Environmental Science",
+   "Issn": "17551315, 17551307",
+   "SJR": "0,214",
+   "Sourceid": "19900195068",
+   "Position": 235
+  },
+  {
+   "Title": "Iranian Conference on Machine Vision and Image Processing, MVIP",
+   "Issn": "21666776, 21666784",
+   "SJR": "0,214",
+   "Sourceid": "21100313909",
+   "Position": 235
+  },
+  {
+   "Title": "International Computer Music Conference, ICMC Proceedings",
+   "Issn": "22233881",
+   "SJR": "0,213",
+   "Sourceid": "21101151802",
+   "Position": 237
+  },
+  {
+   "Title": "Proceedings of the Annual Precise Time and Time Interval Systems and Applications Meeting, PTTI",
+   "Issn": "23332085",
+   "SJR": "0,213",
+   "Sourceid": "21100415037",
+   "Position": 237
+  },
+  {
+   "Title": "IN4PL - Proceedings of the International Conference on Innovative Intelligent Industrial Production and Logistics",
+   "Issn": "21849285",
+   "SJR": "0,212",
+   "Sourceid": "21101186246",
+   "Position": 239
+  },
+  {
+   "Title": "International Symposium on Medical Information and Communication Technology, ISMICT",
+   "Issn": "23268301, 2326828X",
+   "SJR": "0,211",
+   "Sourceid": "21100248833",
+   "Position": 240
+  },
+  {
+   "Title": "Proceedings - Frontiers in Education Conference, FIE",
+   "Issn": "15394565",
+   "SJR": "0,211",
+   "Sourceid": "16719",
+   "Position": 240
+  },
+  {
+   "Title": "Proceedings of the International Conference on Education and Research in Computer Aided Architectural Design in Europe",
+   "Issn": "26841843",
+   "SJR": "0,211",
+   "Sourceid": "21101075992",
+   "Position": 240
+  },
+  {
+   "Title": "IEEE Conference on Evolving and Adaptive Intelligent Systems",
+   "Issn": "23304863, 24734691",
+   "SJR": "0,210",
+   "Sourceid": "21100879718",
+   "Position": 243
+  },
+  {
+   "Title": "Proceedings of the Conference on Production Systems and Logistics",
+   "Issn": "27016277",
+   "SJR": "0,210",
+   "Sourceid": "21101162718",
+   "Position": 243
+  },
+  {
+   "Title": "Proceedings of the International Group for the Psychology of Mathematics Education",
+   "Issn": "0771100X, 27903648",
+   "SJR": "0,210",
+   "Sourceid": "21101194210",
+   "Position": 243
+  },
+  {
+   "Title": "ICSE Workshop on Software Engineering for Adaptive and Self-Managing Systems",
+   "Issn": "21567891, 21572305",
+   "SJR": "0,209",
+   "Sourceid": "21100211110",
+   "Position": 246
+  },
+  {
+   "Title": "IEEE International Conference on Control and Automation, ICCA",
+   "Issn": "19483457, 19483449",
+   "SJR": "0,209",
+   "Sourceid": "21100199742",
+   "Position": 246
+  },
+  {
+   "Title": "Proceedings - International Workshop on Content-Based Multimedia Indexing",
+   "Issn": "19493991",
+   "SJR": "0,209",
+   "Sourceid": "19700180519",
+   "Position": 246
+  },
+  {
+   "Title": "Proceedings of the International Conference on Mine Closure",
+   "Issn": "22088296, 22088288",
+   "SJR": "0,209",
+   "Sourceid": "21101058279",
+   "Position": 246
+  },
+  {
+   "Title": "Canadian Conference on Electrical and Computer Engineering",
+   "Issn": "08407789",
+   "SJR": "0,208",
+   "Sourceid": "26665",
+   "Position": 250
+  },
+  {
+   "Title": "Proceedings of the International Conference on Security and Cryptography",
+   "Issn": "21847711",
+   "SJR": "0,207",
+   "Sourceid": "21101189051",
+   "Position": 251
+  },
+  {
+   "Title": "Electrical Overstress/Electrostatic Discharge Symposium Proceedings",
+   "Issn": "07395159",
+   "SJR": "0,206",
+   "Sourceid": "110509",
+   "Position": 252
+  },
+  {
+   "Title": "International Conference Image and Vision Computing New Zealand",
+   "Issn": "21512205, 21512191",
+   "SJR": "0,206",
+   "Sourceid": "21100199740",
+   "Position": 252
+  },
+  {
+   "Title": "Proceedings - Symposium on Computer Architecture and High Performance Computing",
+   "Issn": "15506533",
+   "SJR": "0,206",
+   "Sourceid": "145120",
+   "Position": 252
+  },
+  {
+   "Title": "Conference Proceedings - IEEE SOUTHEASTCON",
+   "Issn": "1558058X, 10910050",
+   "SJR": "0,205",
+   "Sourceid": "17317",
+   "Position": 255
+  },
+  {
+   "Title": "E3S Web of Conferences",
+   "Issn": "22671242",
+   "SJR": "0,205",
+   "Sourceid": "21100795900",
+   "Position": 255
+  },
+  {
+   "Title": "Geotechnical Special Publication",
+   "Issn": "08950563",
+   "SJR": "0,205",
+   "Sourceid": "27028",
+   "Position": 255
+  },
+  {
+   "Title": "IECON Proceedings (Industrial Electronics Conference)",
+   "Issn": "25771647, 21624704",
+   "SJR": "0,205",
+   "Sourceid": "56670",
+   "Position": 255
+  },
+  {
+   "Title": "Proceedings of the European Conference on Synthetic Aperture Radar, EUSAR",
+   "Issn": "21974403",
+   "SJR": "0,205",
+   "Sourceid": "21100814501",
+   "Position": 255
+  },
+  {
+   "Title": "Proceedings of the International Conference on Offshore Mechanics and Arctic Engineering - OMAE",
+   "Issn": "-",
+   "SJR": "0,205",
+   "Sourceid": "91440",
+   "Position": 255
+  },
+  {
+   "Title": "Conference of Open Innovation Association, FRUCT",
+   "Issn": "23057254",
+   "SJR": "0,204",
+   "Sourceid": "21100305223",
+   "Position": 261
+  },
+  {
+   "Title": "Conference on Control and Fault-Tolerant Systems, SysTol",
+   "Issn": "21621195, 21621209",
+   "SJR": "0,204",
+   "Sourceid": "21100291862",
+   "Position": 261
+  },
+  {
+   "Title": "International Conference on Computer Supported Education, CSEDU - Proceedings",
+   "Issn": "21845026",
+   "SJR": "0,204",
+   "Sourceid": "21101107938",
+   "Position": 261
+  },
+  {
+   "Title": "Proceedings of the International Association of Hydrological Sciences",
+   "Issn": "2199899X, 21998981",
+   "SJR": "0,203",
+   "Sourceid": "21100861094",
+   "Position": 264
+  },
+  {
+   "Title": "Proceedings of the International Conference on Speech Prosody",
+   "Issn": "23332042",
+   "SJR": "0,203",
+   "Sourceid": "21100325069",
+   "Position": 264
+  },
+  {
+   "Title": "Proceedings of RAGtime",
+   "Issn": "23365668, 23365676",
+   "SJR": "0,202",
+   "Sourceid": "21100851338",
+   "Position": 266
+  },
+  {
+   "Title": "Proceedings of the IEEE International Conference on VLSI Design",
+   "Issn": "10639667",
+   "SJR": "0,201",
+   "Sourceid": "14953",
+   "Position": 267
+  },
+  {
+   "Title": "Proceedings of the International Conference on Parallel and Distributed Systems - ICPADS",
+   "Issn": "15219097",
+   "SJR": "0,201",
+   "Sourceid": "69957",
+   "Position": 267
+  },
+  {
+   "Title": "ASEE Annual Conference and Exposition, Conference Proceedings",
+   "Issn": "21535965",
+   "SJR": "0,200",
+   "Sourceid": "21100797240",
+   "Position": 269
+  },
+  {
+   "Title": "Proceedings of the International Conference on Computer-Aided Architectural Design Research in Asia",
+   "Issn": "27104265, 27104257",
+   "SJR": "0,200",
+   "Sourceid": "21101210850",
+   "Position": 269
+  },
+  {
+   "Title": "Proceedings - Graphics Interface",
+   "Issn": "07135424",
+   "SJR": "0,199",
+   "Sourceid": "25516",
+   "Position": 271
+  },
+  {
+   "Title": "Progress in Biomedical Optics and Imaging - Proceedings of SPIE",
+   "Issn": "16057422",
+   "SJR": "0,199",
+   "Sourceid": "130022",
+   "Position": 271
+  },
+  {
+   "Title": "Acta Polytechnica CTU Proceedings",
+   "Issn": "23365382",
+   "SJR": "0,198",
+   "Sourceid": "21100980108",
+   "Position": 273
+  },
+  {
+   "Title": "Proceedings of International Seminar/Workshop on Direct and Inverse Problems of Electromagnetic and Acoustic Wave Theory, DIPED",
+   "Issn": "21653585, 21653593",
+   "SJR": "0,198",
+   "Sourceid": "21100222926",
+   "Position": 273
+  },
+  {
+   "Title": "IEEE International Ultrasonics Symposium, IUS",
+   "Issn": "19485727, 19485719",
+   "SJR": "0,197",
+   "Sourceid": "21100219905",
+   "Position": 275
+  },
+  {
+   "Title": "International Conference Recent Advances in Natural Language Processing, RANLP",
+   "Issn": "13138502",
+   "SJR": "0,197",
+   "Sourceid": "21100216911",
+   "Position": 275
+  },
+  {
+   "Title": "PCIM Europe Conference Proceedings",
+   "Issn": "21913358",
+   "SJR": "0,197",
+   "Sourceid": "21100229181",
+   "Position": 275
+  },
+  {
+   "Title": "Proceedings - Asia-Pacific Software Engineering Conference, APSEC",
+   "Issn": "15301362",
+   "SJR": "0,197",
+   "Sourceid": "145296",
+   "Position": 275
+  },
+  {
+   "Title": "SEG Technical Program Expanded Abstracts",
+   "Issn": "10523812",
+   "SJR": "0,197",
+   "Sourceid": "5100152902",
+   "Position": 275
+  },
+  {
+   "Title": "EPiC Series in Computing",
+   "Issn": "23987340",
+   "SJR": "0,196",
+   "Sourceid": "21100948914",
+   "Position": 280
+  },
+  {
+   "Title": "International Conference on Enterprise Information Systems, ICEIS - Proceedings",
+   "Issn": "21844992",
+   "SJR": "0,196",
+   "Sourceid": "21101107935",
+   "Position": 280
+  },
+  {
+   "Title": "Brazilian Symposium on Computing System Engineering, SBESC",
+   "Issn": "23247886, 23247894",
+   "SJR": "0,194",
+   "Sourceid": "21100239654",
+   "Position": 282
+  },
+  {
+   "Title": "Proceedings - SPE International Symposium on Formation Damage Control",
+   "Issn": "26434830, 26434849",
+   "SJR": "0,194",
+   "Sourceid": "97616",
+   "Position": 282
+  },
+  {
+   "Title": "Proceedings of the International ISCRAM Conference",
+   "Issn": "24113387",
+   "SJR": "0,194",
+   "Sourceid": "21100802691",
+   "Position": 282
+  },
+  {
+   "Title": "IEEE Workshop on Local and Metropolitan Area Networks",
+   "Issn": "19440375, 19440367",
+   "SJR": "0,193",
+   "Sourceid": "21100197335",
+   "Position": 285
+  },
+  {
+   "Title": "American Society of Mechanical Engineers, Fluids Engineering Division (Publication) FEDSM",
+   "Issn": "08888116",
+   "SJR": "0,192",
+   "Sourceid": "75884",
+   "Position": 286
+  },
+  {
+   "Title": "IEEE International Conference on Industrial Engineering and Engineering Management",
+   "Issn": "2157362X, 21573611",
+   "SJR": "0,192",
+   "Sourceid": "21100197517",
+   "Position": 286
+  },
+  {
+   "Title": "International Symposium on Image and Signal Processing and Analysis, ISPA",
+   "Issn": "18455921, 18492266",
+   "SJR": "0,192",
+   "Sourceid": "21100297817",
+   "Position": 286
+  },
+  {
+   "Title": "ACM International Conference Proceeding Series",
+   "Issn": "-",
+   "SJR": "0,191",
+   "Sourceid": "11600154611",
+   "Position": 289
+  },
+  {
+   "Title": "Advances in Knowledge Organization",
+   "Issn": "09385495",
+   "SJR": "0,191",
+   "Sourceid": "21100317406",
+   "Position": 289
+  },
+  {
+   "Title": "Informatik aktuell",
+   "Issn": "1431472X",
+   "SJR": "0,191",
+   "Sourceid": "21100244825",
+   "Position": 289
+  },
+  {
+   "Title": "IEEE Advanced Information Technology, Electronic and Automation Control Conference (IAEAC)",
+   "Issn": "26896621",
+   "SJR": "0,190",
+   "Sourceid": "21101047185",
+   "Position": 292
+  },
+  {
+   "Title": "IEEE International Conference on Group IV Photonics GFP",
+   "Issn": "19492081, 1949209X",
+   "SJR": "0,190",
+   "Sourceid": "19700170836",
+   "Position": 292
+  },
+  {
+   "Title": "International Conference on Agents and Artificial Intelligence",
+   "Issn": "2184433X, 21843589",
+   "SJR": "0,190",
+   "Sourceid": "21101194368",
+   "Position": 292
+  },
+  {
+   "Title": "Proceedings of Technical Papers - International Microsystems, Packaging, Assembly, and Circuits Technology Conference, IMPACT",
+   "Issn": "21505942, 21505934",
+   "SJR": "0,190",
+   "Sourceid": "21100198435",
+   "Position": 292
+  },
+  {
+   "Title": "Proceedings of the Information Visualization Conference",
+   "Issn": "10939547",
+   "SJR": "0,190",
+   "Sourceid": "25533",
+   "Position": 292
+  },
+  {
+   "Title": "Proceedings - International Conference on Computational Intelligence and Networks",
+   "Issn": "23755822",
+   "SJR": "0,189",
+   "Sourceid": "21100903487",
+   "Position": 297
+  },
+  {
+   "Title": "Proceedings of the International Workshop on Innovative Simulation for Health Care, IWISH",
+   "Issn": "27240371",
+   "SJR": "0,189",
+   "Sourceid": "21101189272",
+   "Position": 297
+  },
+  {
+   "Title": "Proceedings of IEEE/ACS International Conference on Computer Systems and Applications, AICCSA",
+   "Issn": "21615330, 21615322",
+   "SJR": "0,188",
+   "Sourceid": "21100198533",
+   "Position": 299
+  },
+  {
+   "Title": "Proceedings of the IEEE International Conference on Software Engineering and Service Sciences, ICSESS",
+   "Issn": "23270586, 23270594",
+   "SJR": "0,188",
+   "Sourceid": "21100274216",
+   "Position": 299
+  },
+  {
+   "Title": "International Conference on Electical Drives and Power Electronics",
+   "Issn": "13393944",
+   "SJR": "0,187",
+   "Sourceid": "21100855976",
+   "Position": 301
+  },
+  {
+   "Title": "International Conference on Virtual Rehabilitation, ICVR",
+   "Issn": "23319569",
+   "SJR": "0,187",
+   "Sourceid": "21100800099",
+   "Position": 301
+  },
+  {
+   "Title": "Journal of Physics: Conference Series",
+   "Issn": "17426588, 17426596",
+   "SJR": "0,187",
+   "Sourceid": "130053",
+   "Position": 301
+  },
+  {
+   "Title": "Proceedings - International Conference on Advanced Computer Information Technologies, ACIT",
+   "Issn": "27705218, 27705226",
+   "SJR": "0,187",
+   "Sourceid": "21101198489",
+   "Position": 301
+  },
+  {
+   "Title": "International Conference on Systems, Signals, and Image Processing",
+   "Issn": "21578702, 21578672",
+   "SJR": "0,186",
+   "Sourceid": "20300195011",
+   "Position": 305
+  },
+  {
+   "Title": "AP-S International Symposium (Digest) (IEEE Antennas and Propagation Society)",
+   "Issn": "15223965, 19471491",
+   "SJR": "0,185",
+   "Sourceid": "18719",
+   "Position": 306
+  },
+  {
+   "Title": "International Conference on Harbour, Maritime and Multimodal Logistics Modelling and Simulation",
+   "Issn": "27240339",
+   "SJR": "0,185",
+   "Sourceid": "21101111525",
+   "Position": 306
+  },
+  {
+   "Title": "International Conference on Information Systems Security and Privacy",
+   "Issn": "21844356",
+   "SJR": "0,185",
+   "Sourceid": "21101185816",
+   "Position": 306
+  },
+  {
+   "Title": "Proceedings of International Conference on Communications, Electromagnetic and Medical Applications, CEMA",
+   "Issn": "13142100",
+   "SJR": "0,185",
+   "Sourceid": "21100885073",
+   "Position": 306
+  },
+  {
+   "Title": "International Conference on Control, Automation and Systems",
+   "Issn": "15987833",
+   "SJR": "0,183",
+   "Sourceid": "21100197515",
+   "Position": 310
+  },
+  {
+   "Title": "Engineering for Rural Development",
+   "Issn": "16915976, 16913043",
+   "SJR": "0,182",
+   "Sourceid": "21100198208",
+   "Position": 311
+  },
+  {
+   "Title": "International Conference on Perspective Technologies and Methods in MEMS Design",
+   "Issn": "25735357, 25735373",
+   "SJR": "0,182",
+   "Sourceid": "21101058061",
+   "Position": 311
+  },
+  {
+   "Title": "Proceedings of the Annual Conference of the Prognostics and Health Management Society, PHM",
+   "Issn": "23250178",
+   "SJR": "0,182",
+   "Sourceid": "21100803360",
+   "Position": 311
+  },
+  {
+   "Title": "International Conference on Internet of Things, Big Data and Security, IoTBDS - Proceedings",
+   "Issn": "21844976",
+   "SJR": "0,181",
+   "Sourceid": "21101107942",
+   "Position": 314
+  },
+  {
+   "Title": "International Exchange and Innovation Conference on Engineering and Sciences",
+   "Issn": "24341436",
+   "SJR": "0,181",
+   "Sourceid": "21101178110",
+   "Position": 314
+  },
+  {
+   "Title": "Proceedings - European Council for Modelling and Simulation, ECMS",
+   "Issn": "25222414",
+   "SJR": "0,181",
+   "Sourceid": "21100901430",
+   "Position": 314
+  },
+  {
+   "Title": "Proceedings of the International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications",
+   "Issn": "21845921, 21844321",
+   "SJR": "0,181",
+   "Sourceid": "21101194374",
+   "Position": 314
+  },
+  {
+   "Title": "Vibroengineering Procedia",
+   "Issn": "23450533",
+   "SJR": "0,181",
+   "Sourceid": "21100325436",
+   "Position": 314
+  },
+  {
+   "Title": "International Conference on Advanced Technologies for Communications",
+   "Issn": "21621020, 21621039",
+   "SJR": "0,180",
+   "Sourceid": "20600195633",
+   "Position": 319
+  },
+  {
+   "Title": "International Conference on Vehicle Technology and Intelligent Transport Systems, VEHITS - Proceedings",
+   "Issn": "2184495X",
+   "SJR": "0,180",
+   "Sourceid": "21101107937",
+   "Position": 319
+  },
+  {
+   "Title": "Proceedings - IEEE International Conference on Dielectric Liquids",
+   "Issn": "21533725, 21533733",
+   "SJR": "0,180",
+   "Sourceid": "20300195043",
+   "Position": 319
+  },
+  {
+   "Title": "World Construction Symposium",
+   "Issn": "23620935",
+   "SJR": "0,180",
+   "Sourceid": "21101056430",
+   "Position": 319
+  },
+  {
+   "Title": "Proceedings - Applied Imagery Pattern Recognition Workshop",
+   "Issn": "21642516",
+   "SJR": "0,179",
+   "Sourceid": "21100479955",
+   "Position": 323
+  },
+  {
+   "Title": "Proceedings - International Carnahan Conference on Security Technology",
+   "Issn": "10716572",
+   "SJR": "0,179",
+   "Sourceid": "145377",
+   "Position": 323
+  },
+  {
+   "Title": "IEEE Region 10 Annual International Conference, Proceedings/TENCON",
+   "Issn": "21593450, 21593442",
+   "SJR": "0,177",
+   "Sourceid": "31517",
+   "Position": 325
+  },
+  {
+   "Title": "International Conference on Advanced Mechatronic Systems, ICAMechS",
+   "Issn": "23250682, 23250690",
+   "SJR": "0,177",
+   "Sourceid": "21100296212",
+   "Position": 325
+  },
+  {
+   "Title": "International Conference on Information and Communication Technologies for Ageing Well and e-Health, ICT4AWE - Proceedings",
+   "Issn": "21844984",
+   "SJR": "0,177",
+   "Sourceid": "21101107947",
+   "Position": 325
+  },
+  {
+   "Title": "International Seminar on ORC Power Systems",
+   "Issn": "27097609",
+   "SJR": "0,177",
+   "Sourceid": "21101124724",
+   "Position": 325
+  },
+  {
+   "Title": "International Symposium on Advanced Networks and Telecommunication Systems, ANTS",
+   "Issn": "21531684",
+   "SJR": "0,177",
+   "Sourceid": "19900193965",
+   "Position": 325
+  },
+  {
+   "Title": "Proceedings of the Asian Test Symposium",
+   "Issn": "10817735",
+   "SJR": "0,177",
+   "Sourceid": "14494",
+   "Position": 325
+  },
+  {
+   "Title": "Proceedings of the European Conference on e-Learning, ECEL",
+   "Issn": "20488637, 20488645",
+   "SJR": "0,177",
+   "Sourceid": "21100307487",
+   "Position": 325
+  },
+  {
+   "Title": "International Conference on Electrical Engineering, Computer Science and Informatics (EECSI)",
+   "Issn": "2407439X",
+   "SJR": "0,176",
+   "Sourceid": "21100856637",
+   "Position": 332
+  },
+  {
+   "Title": "Proceedings of the International Spring Seminar on Electronics Technology",
+   "Issn": "21612528, 21612536",
+   "SJR": "0,176",
+   "Sourceid": "20600195641",
+   "Position": 332
+  },
+  {
+   "Title": "Asia-Pacific Microwave Conference Proceedings, APMC",
+   "Issn": "26903946",
+   "SJR": "0,175",
+   "Sourceid": "21101215131",
+   "Position": 334
+  },
+  {
+   "Title": "Conference Proceedings of the European sCO2 Conference",
+   "Issn": "25107852",
+   "SJR": "0,175",
+   "Sourceid": "21101164606",
+   "Position": 334
+  },
+  {
+   "Title": "International Conference on Pattern Recognition Applications and Methods",
+   "Issn": "21844313",
+   "SJR": "0,175",
+   "Sourceid": "21101183610",
+   "Position": 334
+  },
+  {
+   "Title": "Proceedings - IEEE International Conference on Electronics and Nanotechnology, ELNANO",
+   "Issn": "23776935, 26933535",
+   "SJR": "0,174",
+   "Sourceid": "21101198490",
+   "Position": 337
+  },
+  {
+   "Title": "ASHRAE and IBPSA-USA Building Simulation Conference",
+   "Issn": "25746308",
+   "SJR": "0,173",
+   "Sourceid": "21101041861",
+   "Position": 338
+  },
+  {
+   "Title": "Eurographics Workshop on Visual Computing for Biomedicine",
+   "Issn": "20705786, 20705778",
+   "SJR": "0,173",
+   "Sourceid": "21101131215",
+   "Position": 338
+  },
+  {
+   "Title": "IEEE International Symposium on Precision Clock Synchronization for Measurement, Control, and Communication, ISPCS",
+   "Issn": "19490313, 19490305",
+   "SJR": "0,173",
+   "Sourceid": "20600195624",
+   "Position": 338
+  },
+  {
+   "Title": "Proceedings of the ACM/IEEE Joint Conference on Digital Libraries",
+   "Issn": "15525996",
+   "SJR": "0,173",
+   "Sourceid": "145752",
+   "Position": 338
+  },
+  {
+   "Title": "Proceedings of the International Astronautical Congress, IAC",
+   "Issn": "00741795",
+   "SJR": "0,173",
+   "Sourceid": "21100255701",
+   "Position": 338
+  },
+  {
+   "Title": "Olympiads in Informatics",
+   "Issn": "18227732",
+   "SJR": "0,172",
+   "Sourceid": "21100327720",
+   "Position": 343
+  },
+  {
+   "Title": "Proceedings - International Conference on Developments in eSystems Engineering, DeSE",
+   "Issn": "21611343",
+   "SJR": "0,172",
+   "Sourceid": "21100885000",
+   "Position": 343
+  },
+  {
+   "Title": "Proceedings - International Conference on Knowledge and Systems Engineering, KSE",
+   "Issn": "26944804",
+   "SJR": "0,172",
+   "Sourceid": "21101131205",
+   "Position": 343
+  },
+  {
+   "Title": "Proceedings of the IEEE National Aerospace Electronics Conference, NAECON",
+   "Issn": "23792027, 05473578",
+   "SJR": "0,172",
+   "Sourceid": "21100457014",
+   "Position": 343
+  },
+  {
+   "Title": "IFIP Wireless Days",
+   "Issn": "2156972X, 21569711",
+   "SJR": "0,170",
+   "Sourceid": "21100197356",
+   "Position": 347
+  },
+  {
+   "Title": "International Conference on Emerging Trends in Engineering and Technology, ICETET",
+   "Issn": "21570485, 21570477",
+   "SJR": "0,170",
+   "Sourceid": "21100198436",
+   "Position": 347
+  },
+  {
+   "Title": "OpenAccess Series in Informatics",
+   "Issn": "21906807",
+   "SJR": "0,170",
+   "Sourceid": "21100235606",
+   "Position": 347
+  },
+  {
+   "Title": "Proceedings Elmar - International Symposium Electronics in Marine",
+   "Issn": "13342630",
+   "SJR": "0,170",
+   "Sourceid": "145063",
+   "Position": 347
+  },
+  {
+   "Title": "Proceedings of the European Conference on Games-based Learning",
+   "Issn": "20490992",
+   "SJR": "0,170",
+   "Sourceid": "21100293202",
+   "Position": 347
+  },
+  {
+   "Title": "Proceedings of the International Multi-Conference on Society, Cybernetics and Informatics, IMSCI",
+   "Issn": "2831722X",
+   "SJR": "0,168",
+   "Sourceid": "21101132429",
+   "Position": 352
+  },
+  {
+   "Title": "Transactions of the American Nuclear Society",
+   "Issn": "0003018X",
+   "SJR": "0,168",
+   "Sourceid": "29362",
+   "Position": 352
+  },
+  {
+   "Title": "Vide. Tehnologija. Resursi - Environment, Technology, Resources",
+   "Issn": "16915402",
+   "SJR": "0,167",
+   "Sourceid": "21100329542",
+   "Position": 354
+  },
+  {
+   "Title": "CEUR Workshop Proceedings",
+   "Issn": "16130073",
+   "SJR": "0,166",
+   "Sourceid": "21100218356",
+   "Position": 355
+  },
+  {
+   "Title": "IEEE International Conference on Microelectronic Test Structures",
+   "Issn": "10719032, 21581029",
+   "SJR": "0,166",
+   "Sourceid": "79800",
+   "Position": 355
+  },
+  {
+   "Title": "Proceedings of the International Conference on Power Electronics and Drive Systems",
+   "Issn": "21645256, 21645264",
+   "SJR": "0,166",
+   "Sourceid": "26137",
+   "Position": 355
+  },
+  {
+   "Title": "IEEE International Integrated Reliability Workshop Final Report",
+   "Issn": "23748036, 19308841",
+   "SJR": "0,165",
+   "Sourceid": "21101214476",
+   "Position": 358
+  },
+  {
+   "Title": "Proceedings of the International Conference on Tourism Research",
+   "Issn": "25163612",
+   "SJR": "0,165",
+   "Sourceid": "21101061934",
+   "Position": 358
+  },
+  {
+   "Title": "Springer Proceedings in Business and Economics",
+   "Issn": "21987246, 21987254",
+   "SJR": "0,165",
+   "Sourceid": "21101077468",
+   "Position": 358
+  },
+  {
+   "Title": "System Safety: Human - Technical Facility - Environment",
+   "Issn": "26575450",
+   "SJR": "0,165",
+   "Sourceid": "21101188201",
+   "Position": 358
+  },
+  {
+   "Title": "Computing in Cardiology",
+   "Issn": "2325887X, 23258861",
+   "SJR": "0,164",
+   "Sourceid": "21100236007",
+   "Position": 362
+  },
+  {
+   "Title": "Proceedings of the Workshop on Enabling Technologies: Infrastructure for Collaborative Enterprises, WET ICE",
+   "Issn": "15244547",
+   "SJR": "0,164",
+   "Sourceid": "120165",
+   "Position": 362
+  },
+  {
+   "Title": "Challenges to National Defence in Contemporary Geopolitical Situation",
+   "Issn": "25388959",
+   "SJR": "0,163",
+   "Sourceid": "21101049060",
+   "Position": 364
+  },
+  {
+   "Title": "IEEE International Symposium on Electromagnetic Compatibility",
+   "Issn": "2158110X, 21581118",
+   "SJR": "0,163",
+   "Sourceid": "17274",
+   "Position": 364
+  },
+  {
+   "Title": "International Conference on Infrared, Millimeter, and Terahertz Waves, IRMMW-THz",
+   "Issn": "21622027, 21622035",
+   "SJR": "0,162",
+   "Sourceid": "21100228501",
+   "Position": 366
+  },
+  {
+   "Title": "Mediterranean Microwave Symposium",
+   "Issn": "21579830, 21579822",
+   "SJR": "0,161",
+   "Sourceid": "20600195647",
+   "Position": 367
+  },
+  {
+   "Title": "Digests of the Intermag Conference",
+   "Issn": "00746843",
+   "SJR": "0,160",
+   "Sourceid": "99585",
+   "Position": 368
+  },
+  {
+   "Title": "IEEE International Conference on Consumer Electronics - Berlin, ICCE-Berlin",
+   "Issn": "21666822, 21666814",
+   "SJR": "0,160",
+   "Sourceid": "21100223125",
+   "Position": 368
+  },
+  {
+   "Title": "International Conference on Fluid Flow, Heat and Mass Transfer",
+   "Issn": "23693029",
+   "SJR": "0,160",
+   "Sourceid": "21100854756",
+   "Position": 368
+  },
+  {
+   "Title": "Proceedings of the Annual Offshore Technology Conference",
+   "Issn": "01603663",
+   "SJR": "0,160",
+   "Sourceid": "110624",
+   "Position": 368
+  },
+  {
+   "Title": "International Conference on Transparent Optical Networks",
+   "Issn": "21627339",
+   "SJR": "0,159",
+   "Sourceid": "20300195064",
+   "Position": 372
+  },
+  {
+   "Title": "Proceedings of the Asian Technology Conference in Mathematics",
+   "Issn": "19404204",
+   "SJR": "0,159",
+   "Sourceid": "21101045273",
+   "Position": 372
+  },
+  {
+   "Title": "Proceedings of the International Food Operations and Processing Simulation Workshop, FOODOPS",
+   "Issn": "27240355",
+   "SJR": "0,159",
+   "Sourceid": "21101189301",
+   "Position": 372
+  },
+  {
+   "Title": "Eurographics Workshop on 3D Object Retrieval, EG 3DOR",
+   "Issn": "19970471, 19970463",
+   "SJR": "0,158",
+   "Sourceid": "21100255386",
+   "Position": 375
+  },
+  {
+   "Title": "Proceedings - International Conference on Informatics and Computational Sciences",
+   "Issn": "27677087, 27677079",
+   "SJR": "0,158",
+   "Sourceid": "21101131206",
+   "Position": 375
+  },
+  {
+   "Title": "Conference on Millimeter-Wave and Terahertz Technologies, MMWaTT",
+   "Issn": "21570965, 21570973",
+   "SJR": "0,157",
+   "Sourceid": "21100248890",
+   "Position": 377
+  },
+  {
+   "Title": "Eurographics Italian Chapter Proceedings - Smart Tools and Applications in Graphics, STAG",
+   "Issn": "26174855",
+   "SJR": "0,157",
+   "Sourceid": "21101204690",
+   "Position": 377
+  },
+  {
+   "Title": "Final Program and Proceedings - IS and T/SID Color Imaging Conference",
+   "Issn": "21692629, 21669635",
+   "SJR": "0,157",
+   "Sourceid": "2300147403",
+   "Position": 377
+  },
+  {
+   "Title": "Proceedings of the International Conference on Electrical Engineering and Informatics",
+   "Issn": "21556830",
+   "SJR": "0,157",
+   "Sourceid": "21100992210",
+   "Position": 377
+  },
+  {
+   "Title": "SPE International Oilfield Chemistry Symposium Proceedings",
+   "Issn": "10461779",
+   "SJR": "0,157",
+   "Sourceid": "120139",
+   "Position": 377
+  },
+  {
+   "Title": "Transport Means - Proceedings of the International Conference",
+   "Issn": "1822296X",
+   "SJR": "0,157",
+   "Sourceid": "19700200804",
+   "Position": 377
+  },
+  {
+   "Title": "World Congress in Computational Mechanics and ECCOMAS Congress",
+   "Issn": "26966999",
+   "SJR": "0,157",
+   "Sourceid": "21101070906",
+   "Position": 377
+  },
+  {
+   "Title": "Annual Report - Conference on Electrical Insulation and Dielectric Phenomena, CEIDP",
+   "Issn": "00849162",
+   "SJR": "0,156",
+   "Sourceid": "18789",
+   "Position": 384
+  },
+  {
+   "Title": "Conference Digest - IEEE International Semiconductor Laser Conference",
+   "Issn": "08999406",
+   "SJR": "0,156",
+   "Sourceid": "29726",
+   "Position": 384
+  },
+  {
+   "Title": "Proceedings - International Symposium on Parallel Architectures, Algorithms and Programming, PAAP",
+   "Issn": "21683042, 21683034",
+   "SJR": "0,156",
+   "Sourceid": "21100239657",
+   "Position": 384
+  },
+  {
+   "Title": "Proceedings of the International Conference on Software Engineering and Knowledge Engineering, SEKE",
+   "Issn": "23259086, 23259000",
+   "SJR": "0,156",
+   "Sourceid": "21100400011",
+   "Position": 384
+  },
+  {
+   "Title": "International Conference on Research and Innovation in Information Systems, ICRIIS",
+   "Issn": "23248149, 23248157",
+   "SJR": "0,155",
+   "Sourceid": "21100298607",
+   "Position": 388
+  },
+  {
+   "Title": "LEOS Summer Topical Meeting",
+   "Issn": "23768614, 10994742",
+   "SJR": "0,155",
+   "Sourceid": "15535",
+   "Position": 388
+  },
+  {
+   "Title": "Proceedings of International Conference of the Learning Sciences, ICLS",
+   "Issn": "18149316",
+   "SJR": "0,155",
+   "Sourceid": "21100400012",
+   "Position": 388
+  },
+  {
+   "Title": "International Conference on Geographical Information Systems Theory, Applications and Management, GISTAM - Proceedings",
+   "Issn": "2184500X",
+   "SJR": "0,154",
+   "Sourceid": "21101107946",
+   "Position": 391
+  },
+  {
+   "Title": "Materials Research Proceedings",
+   "Issn": "24743941, 2474395X",
+   "SJR": "0,154",
+   "Sourceid": "21101041837",
+   "Position": 391
+  },
+  {
+   "Title": "New Trends in Civil Aviation",
+   "Issn": "26947854",
+   "SJR": "0,154",
+   "Sourceid": "21101121706",
+   "Position": 391
+  },
+  {
+   "Title": "Proceedings of the Hamburg International Conference of Logistics",
+   "Issn": "23654430, 23655070",
+   "SJR": "0,154",
+   "Sourceid": "21101083423",
+   "Position": 391
+  },
+  {
+   "Title": "Proceedings of the International Conference on Optimisation of Electrical and Electronic Equipment, OPTIM",
+   "Issn": "18420133",
+   "SJR": "0,154",
+   "Sourceid": "19700177043",
+   "Position": 391
+  },
+  {
+   "Title": "Proceedings of the International Ship Control Systems Symposium",
+   "Issn": "26318741",
+   "SJR": "0,154",
+   "Sourceid": "21101052918",
+   "Position": 391
+  },
+  {
+   "Title": "AIP Conference Proceedings",
+   "Issn": "0094243X, 15517616",
+   "SJR": "0,153",
+   "Sourceid": "26916",
+   "Position": 397
+  },
+  {
+   "Title": "ICSBT International Conference on Smart Business Technologies",
+   "Issn": "2184772X",
+   "SJR": "0,153",
+   "Sourceid": "21101185266",
+   "Position": 397
+  },
+  {
+   "Title": "IEEE Region 10 Humanitarian Technology Conference, R10-HTC",
+   "Issn": "25727621",
+   "SJR": "0,153",
+   "Sourceid": "21100902135",
+   "Position": 397
+  },
+  {
+   "Title": "International SAMPE Technical Conference",
+   "Issn": "08922624",
+   "SJR": "0,153",
+   "Sourceid": "31921",
+   "Position": 397
+  },
+  {
+   "Title": "Proceedings - RoEduNet IEEE International Conference",
+   "Issn": "20681038",
+   "SJR": "0,153",
+   "Sourceid": "20300195012",
+   "Position": 397
+  },
+  {
+   "Title": "Proceedings of the European Wave and Tidal Energy Conference",
+   "Issn": "27066940, 27066932",
+   "SJR": "0,153",
+   "Sourceid": "21101066963",
+   "Position": 397
+  },
+  {
+   "Title": "IEEE Conference Record of Annual Pulp and Paper Industry Technical Conference",
+   "Issn": "01902172",
+   "SJR": "0,152",
+   "Sourceid": "97855",
+   "Position": 403
+  },
+  {
+   "Title": "International Conference on Embedded Wireless Systems and Networks",
+   "Issn": "25622331",
+   "SJR": "0,152",
+   "Sourceid": "21101067699",
+   "Position": 403
+  },
+  {
+   "Title": "Software Engineering Education Conference, Proceedings",
+   "Issn": "10930175",
+   "SJR": "0,152",
+   "Sourceid": "18620",
+   "Position": 403
+  },
+  {
+   "Title": "World Automation Congress Proceedings",
+   "Issn": "21544832, 21544824",
+   "SJR": "0,152",
+   "Sourceid": "21100223112",
+   "Position": 403
+  },
+  {
+   "Title": "Brazilian Symposium of Computer Graphic and Image Processing",
+   "Issn": "15301834",
+   "SJR": "0,151",
+   "Sourceid": "10300153337",
+   "Position": 407
+  },
+  {
+   "Title": "European Conference on Information Warfare and Security, ECCWS",
+   "Issn": "20488602, 20488610",
+   "SJR": "0,151",
+   "Sourceid": "21100286322",
+   "Position": 407
+  },
+  {
+   "Title": "International Conference on Advanced Robotics and Intelligent Systems, ARIS",
+   "Issn": "25726919, 23743255",
+   "SJR": "0,151",
+   "Sourceid": "21100879714",
+   "Position": 407
+  },
+  {
+   "Title": "International Conference on Web Information Systems and Technologies, WEBIST - Proceedings",
+   "Issn": "21843252",
+   "SJR": "0,151",
+   "Sourceid": "21101131204",
+   "Position": 407
+  },
+  {
+   "Title": "IEEE AFRICON Conference",
+   "Issn": "21530033, 21530025",
+   "SJR": "0,150",
+   "Sourceid": "88865",
+   "Position": 411
+  },
+  {
+   "Title": "International Conference on Higher Education Advances",
+   "Issn": "26035871",
+   "SJR": "0,150",
+   "Sourceid": "21101017883",
+   "Position": 411
+  },
+  {
+   "Title": "International Conference on Space Science and Communication, IconSpace",
+   "Issn": "21654301, 2165431X",
+   "SJR": "0,150",
+   "Sourceid": "21100269617",
+   "Position": 411
+  },
+  {
+   "Title": "International Workshop on System Level Interconnect Prediction, SLIP",
+   "Issn": "15445631",
+   "SJR": "0,150",
+   "Sourceid": "21100982280",
+   "Position": 411
+  },
+  {
+   "Title": "Proceedings of the International Conference on Virtual Learning",
+   "Issn": "18448933, 29719291",
+   "SJR": "0,150",
+   "Sourceid": "21101172912",
+   "Position": 411
+  },
+  {
+   "Title": "Computer-Supported Collaborative Learning Conference, CSCL",
+   "Issn": "15734552",
+   "SJR": "0,149",
+   "Sourceid": "21100202122",
+   "Position": 416
+  },
+  {
+   "Title": "Proceedings - International Workshop on Electric Drives, IWED",
+   "Issn": "27677834, 27677842",
+   "SJR": "0,149",
+   "Sourceid": "21101131213",
+   "Position": 416
+  },
+  {
+   "Title": "Proceedings of the IEEE International Conference Image Information Processing",
+   "Issn": "2640074X",
+   "SJR": "0,149",
+   "Sourceid": "21100983207",
+   "Position": 416
+  },
+  {
+   "Title": "Proceedings of the International Conference on Informatics in Control, Automation and Robotics",
+   "Issn": "21842809",
+   "SJR": "0,149",
+   "Sourceid": "21101185513",
+   "Position": 416
+  },
+  {
+   "Title": "AISTech - Iron and Steel Technology Conference Proceedings",
+   "Issn": "15516997",
+   "SJR": "0,148",
+   "Sourceid": "145236",
+   "Position": 420
+  },
+  {
+   "Title": "Eurasia Proceedings of Science, Technology, Engineering and Mathematics",
+   "Issn": "26023199",
+   "SJR": "0,148",
+   "Sourceid": "21101115665",
+   "Position": 420
+  },
+  {
+   "Title": "Iberian Conference on Information Systems and Technologies, CISTI",
+   "Issn": "21660735, 21660727",
+   "SJR": "0,148",
+   "Sourceid": "21100219921",
+   "Position": 420
+  },
+  {
+   "Title": "Proceedings of the International Offshore and Polar Engineering Conference",
+   "Issn": "15551792, 10986189",
+   "SJR": "0,148",
+   "Sourceid": "77392",
+   "Position": 420
+  },
+  {
+   "Title": "Progress in Marine Science and Technology",
+   "Issn": "25430963, 25430955",
+   "SJR": "0,148",
+   "Sourceid": "21101107127",
+   "Position": 420
+  },
+  {
+   "Title": "Brazilian Symposium on Games and Digital Entertainment, SBGAMES",
+   "Issn": "21596662, 21596654",
+   "SJR": "0,147",
+   "Sourceid": "21100225801",
+   "Position": 425
+  },
+  {
+   "Title": "International Conference on Advances in Biomedical Engineering, ICABME",
+   "Issn": "23775688, 23775696",
+   "SJR": "0,147",
+   "Sourceid": "21100886516",
+   "Position": 425
+  },
+  {
+   "Title": "Proceedings of the European Conference on Innovation and Entrepreneurship, ECIE",
+   "Issn": "20491050",
+   "SJR": "0,147",
+   "Sourceid": "21100783589",
+   "Position": 425
+  },
+  {
+   "Title": "Proceedings of the European Conference on Knowledge Management, ECKM",
+   "Issn": "20488963, 20488971",
+   "SJR": "0,147",
+   "Sourceid": "21100203125",
+   "Position": 425
+  },
+  {
+   "Title": "Proceedings of the International Conference on Numerical Simulation of Optoelectronic Devices, NUSOD",
+   "Issn": "21583234",
+   "SJR": "0,147",
+   "Sourceid": "20100195043",
+   "Position": 425
+  },
+  {
+   "Title": "Abel Symposia",
+   "Issn": "21932808, 21978549",
+   "SJR": "0,146",
+   "Sourceid": "21100773213",
+   "Position": 430
+  },
+  {
+   "Title": "IEEE Symposium on Wireless Technology and Applications, ISWTA",
+   "Issn": "23247843, 23247851",
+   "SJR": "0,146",
+   "Sourceid": "21100228069",
+   "Position": 430
+  },
+  {
+   "Title": "International Conference on Wavelet Analysis and Pattern Recognition",
+   "Issn": "21585709, 21585695",
+   "SJR": "0,146",
+   "Sourceid": "20300195051",
+   "Position": 430
+  },
+  {
+   "Title": "National Conference with International Participation, TELECOM",
+   "Issn": "28375246, 28375238",
+   "SJR": "0,146",
+   "Sourceid": "21101222663",
+   "Position": 430
+  },
+  {
+   "Title": "Proceedings of International Conference on Artificial Life and Robotics",
+   "Issn": "24359157",
+   "SJR": "0,146",
+   "Sourceid": "21101050032",
+   "Position": 430
+  },
+  {
+   "Title": "Proceedings of SPIE - The International Society for Optical Engineering",
+   "Issn": "1996756X, 0277786X",
+   "SJR": "0,146",
+   "Sourceid": "40067",
+   "Position": 430
+  },
+  {
+   "Title": "Wave Electronics and its Application in Information and Telecommunication Systems, WECONF - Conference Proceedings",
+   "Issn": "27693538, 2769352X",
+   "SJR": "0,146",
+   "Sourceid": "21101150406",
+   "Position": 430
+  },
+  {
+   "Title": "ASTM Special Technical Publication",
+   "Issn": "00660558",
+   "SJR": "0,145",
+   "Sourceid": "29246",
+   "Position": 437
+  },
+  {
+   "Title": "International Conference on Civil, Structural and Transportation Engineering",
+   "Issn": "23693002",
+   "SJR": "0,145",
+   "Sourceid": "21100900305",
+   "Position": 437
+  },
+  {
+   "Title": "International Conference on Sport Sciences Research and Technology Support, icSPORTS - Proceedings",
+   "Issn": "21843201",
+   "SJR": "0,145",
+   "Sourceid": "21101131214",
+   "Position": 437
+  },
+  {
+   "Title": "International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management, IC3K - Proceedings",
+   "Issn": "21843228",
+   "SJR": "0,145",
+   "Sourceid": "21101131209",
+   "Position": 437
+  },
+  {
+   "Title": "International Workshop on Visual Analytics",
+   "Issn": "26644487",
+   "SJR": "0,145",
+   "Sourceid": "21101070215",
+   "Position": 437
+  },
+  {
+   "Title": "Academy of Management Annual Meeting Proceedings",
+   "Issn": "00650668, 21516561",
+   "SJR": "0,144",
+   "Sourceid": "21101208626",
+   "Position": 442
+  },
+  {
+   "Title": "IEEE Conference on Antenna Measurements and Applications, CAMA",
+   "Issn": "26436795, 24741760",
+   "SJR": "0,144",
+   "Sourceid": "21101136249",
+   "Position": 442
+  },
+  {
+   "Title": "International Conference on Operations Research and Enterprise Systems",
+   "Issn": "21844372",
+   "SJR": "0,143",
+   "Sourceid": "21101180312",
+   "Position": 444
+  },
+  {
+   "Title": "Proceedings - IEEE International Symposium on Rapid System Prototyping, RSP",
+   "Issn": "21505519, 21505500",
+   "SJR": "0,143",
+   "Sourceid": "21100228514",
+   "Position": 444
+  },
+  {
+   "Title": "Proceedings of the International Conference on Anti-Counterfeiting, Security and Identification, ASID",
+   "Issn": "21635048, 21635056",
+   "SJR": "0,143",
+   "Sourceid": "21100222906",
+   "Position": 444
+  },
+  {
+   "Title": "Symposium on Lift and Escalator Technologies",
+   "Issn": "20527233, 20527225",
+   "SJR": "0,143",
+   "Sourceid": "21100782970",
+   "Position": 444
+  },
+  {
+   "Title": "ASHRAE Transactions",
+   "Issn": "00012505",
+   "SJR": "0,142",
+   "Sourceid": "110421",
+   "Position": 448
+  },
+  {
+   "Title": "IEEE Electrical Design of Advanced Packaging and Systems Symposium",
+   "Issn": "21511225, 21511233",
+   "SJR": "0,142",
+   "Sourceid": "21100995124",
+   "Position": 448
+  },
+  {
+   "Title": "International Conference of Young Specialists on Micro/Nanotechnologies and Electron Devices, EDM",
+   "Issn": "2325419X, 23254173",
+   "SJR": "0,142",
+   "Sourceid": "21100283376",
+   "Position": 448
+  },
+  {
+   "Title": "Proceedings - International Conference of the Chilean Computer Science Society, SCCC",
+   "Issn": "15224902",
+   "SJR": "0,142",
+   "Sourceid": "144852",
+   "Position": 448
+  },
+  {
+   "Title": "Proceedings of the International Conference on Simulation and Modeling Methodologies, Technologies and Applications",
+   "Issn": "21842841",
+   "SJR": "0,142",
+   "Sourceid": "21101189100",
+   "Position": 448
+  },
+  {
+   "Title": "European Modeling and Simulation Symposium, EMSS",
+   "Issn": "23052023",
+   "SJR": "0,141",
+   "Sourceid": "21101146445",
+   "Position": 453
+  },
+  {
+   "Title": "IEEE Student Conference on Electric Machines and Systems (SCEMS)",
+   "Issn": "27717577",
+   "SJR": "0,141",
+   "Sourceid": "21101198460",
+   "Position": 453
+  },
+  {
+   "Title": "International Conference on Model-Driven Engineering and Software Development",
+   "Issn": "21844348",
+   "SJR": "0,141",
+   "Sourceid": "21101180313",
+   "Position": 453
+  },
+  {
+   "Title": "International Multidisciplinary Scientific GeoConference Surveying Geology and Mining Ecology Management, SGEM",
+   "Issn": "13142704",
+   "SJR": "0,141",
+   "Sourceid": "21100274701",
+   "Position": 453
+  },
+  {
+   "Title": "Proceedings of World Multi-Conference on Systemics, Cybernetics and Informatics, WMSCI",
+   "Issn": "27710947",
+   "SJR": "0,141",
+   "Sourceid": "21101132401",
+   "Position": 453
+  },
+  {
+   "Title": "Frascati Physics Series",
+   "Issn": "11225157",
+   "SJR": "0,140",
+   "Sourceid": "21100247050",
+   "Position": 458
+  },
+  {
+   "Title": "Proceedings - International Conference on Education and Technology, ICET",
+   "Issn": "27704807",
+   "SJR": "0,140",
+   "Sourceid": "21101134686",
+   "Position": 458
+  },
+  {
+   "Title": "Proceedings - International Conference on Field-Programmable Technology, ICFPT",
+   "Issn": "28370430, 28370449",
+   "SJR": "0,140",
+   "Sourceid": "21101207001",
+   "Position": 458
+  },
+  {
+   "Title": "Proceedings of the International Conference on Modeling and Applied Simulation, MAS",
+   "Issn": "27240037",
+   "SJR": "0,140",
+   "Sourceid": "21101189817",
+   "Position": 458
+  },
+  {
+   "Title": "International Conference on Nuclear Engineering, Proceedings, ICONE",
+   "Issn": "-",
+   "SJR": "0,139",
+   "Sourceid": "70075",
+   "Position": 462
+  },
+  {
+   "Title": "Lecture Notes in Informatics (LNI), Proceedings - Series of the Gesellschaft fur Informatik (GI)",
+   "Issn": "29447682, 16175468",
+   "SJR": "0,139",
+   "Sourceid": "21100229106",
+   "Position": 462
+  },
+  {
+   "Title": "Valoda: Nozime un Forma",
+   "Issn": "22560602, 22559256",
+   "SJR": "0,139",
+   "Sourceid": "21100899303",
+   "Position": 462
+  },
+  {
+   "Title": "BIO Web of Conferences",
+   "Issn": "21174458, 22731709",
+   "SJR": "0,138",
+   "Sourceid": "21101157205",
+   "Position": 465
+  },
+  {
+   "Title": "International Conference on ICT and Knowledge Engineering",
+   "Issn": "2157099X, 21570981",
+   "SJR": "0,138",
+   "Sourceid": "21100199567",
+   "Position": 465
+  },
+  {
+   "Title": "Proceedings of the International Conference on Statistics",
+   "Issn": "25627767",
+   "SJR": "0,138",
+   "Sourceid": "21101156107",
+   "Position": 465
+  },
+  {
+   "Title": "Advances in Science and Technology",
+   "Issn": "16628969, 16620356",
+   "SJR": "0,137",
+   "Sourceid": "21101183611",
+   "Position": 468
+  },
+  {
+   "Title": "IET Conference Proceedings",
+   "Issn": "27324494",
+   "SJR": "0,137",
+   "Sourceid": "21101162960",
+   "Position": 468
+  },
+  {
+   "Title": "Proceedings of the Australasian Language Technology Workshop",
+   "Issn": "18347037",
+   "SJR": "0,137",
+   "Sourceid": "21101214488",
+   "Position": 468
+  },
+  {
+   "Title": "Proceedings of the International Conference on Gender Research",
+   "Issn": "25162810",
+   "SJR": "0,137",
+   "Sourceid": "21101060886",
+   "Position": 468
+  },
+  {
+   "Title": "Conference Proceedings - IEEE-IAS/PCA Cement Industry Technical Conference",
+   "Issn": "21559139, 21559155",
+   "SJR": "0,136",
+   "Sourceid": "21100878890",
+   "Position": 472
+  },
+  {
+   "Title": "Proceedings of International Conference on Computational Thinking Education",
+   "Issn": "26645661",
+   "SJR": "0,136",
+   "Sourceid": "21101023397",
+   "Position": 472
+  },
+  {
+   "Title": "Proceedings of International Structural Engineering and Construction",
+   "Issn": "2644108X",
+   "SJR": "0,136",
+   "Sourceid": "21101049145",
+   "Position": 472
+  },
+  {
+   "Title": "Proceedings, International Conference on Electrical, Control and Instrumentation Engineering, ICECIE",
+   "Issn": "28329848, 28329821",
+   "SJR": "0,136",
+   "Sourceid": "21101134664",
+   "Position": 472
+  },
+  {
+   "Title": "International Conference on Software, Knowledge Information, Industrial Management and Applications, SKIMA",
+   "Issn": "25733214, 2373082X",
+   "SJR": "0,135",
+   "Sourceid": "21100879012",
+   "Position": 476
+  },
+  {
+   "Title": "International Symposium on Advances in Computational Heat Transfer",
+   "Issn": "25785486",
+   "SJR": "0,135",
+   "Sourceid": "21100903039",
+   "Position": 476
+  },
+  {
+   "Title": "Mechanical Technology and Structural Materials",
+   "Issn": "18477917",
+   "SJR": "0,135",
+   "Sourceid": "21100840034",
+   "Position": 476
+  },
+  {
+   "Title": "Proceedings IMCIC - International Multi-Conference on Complexity, Informatics and Cybernetics",
+   "Issn": "27715914, 27715922",
+   "SJR": "0,135",
+   "Sourceid": "21101181856",
+   "Position": 476
+  },
+  {
+   "Title": "Proceedings of the Institute of Acoustics",
+   "Issn": "14786095",
+   "SJR": "0,135",
+   "Sourceid": "21100223154",
+   "Position": 476
+  },
+  {
+   "Title": "Proceedings of the International Conference of Architectural Science Association",
+   "Issn": "22093850",
+   "SJR": "0,135",
+   "Sourceid": "21101017886",
+   "Position": 476
+  },
+  {
+   "Title": "Proceedings of the Sound and Music Computing Conferences",
+   "Issn": "25183672",
+   "SJR": "0,135",
+   "Sourceid": "21100985330",
+   "Position": 476
+  },
+  {
+   "Title": "Proceedings of the World Congress on Mechanical, Chemical, and Material Engineering",
+   "Issn": "23698136",
+   "SJR": "0,135",
+   "Sourceid": "21100856779",
+   "Position": 476
+  },
+  {
+   "Title": "Progress in Electromagnetics Research Symposium",
+   "Issn": "19317360, 15599450",
+   "SJR": "0,135",
+   "Sourceid": "21000195302",
+   "Position": 476
+  },
+  {
+   "Title": "International Symposium on Project Approaches in Engineering Education",
+   "Issn": "21831378",
+   "SJR": "0,134",
+   "Sourceid": "21100819033",
+   "Position": 485
+  },
+  {
+   "Title": "Proceedings - International Symposium on Discharges and Electrical Insulation in Vacuum, ISDEIV",
+   "Issn": "10932941",
+   "SJR": "0,134",
+   "Sourceid": "130018",
+   "Position": 485
+  },
+  {
+   "Title": "Proceedings of the European Conference on Management, Leadership and Governance",
+   "Issn": "2048903X, 20489021",
+   "SJR": "0,134",
+   "Sourceid": "21101154806",
+   "Position": 485
+  },
+  {
+   "Title": "CBMS-NSF Regional Conference Series in Applied Mathematics",
+   "Issn": "01639439",
+   "SJR": "0,133",
+   "Sourceid": "21100787044",
+   "Position": 488
+  },
+  {
+   "Title": "Conference on Optical Fiber Communication, Technical Digest Series",
+   "Issn": "-",
+   "SJR": "0,133",
+   "Sourceid": "80086",
+   "Position": 488
+  },
+  {
+   "Title": "National Radio Science Conference, NRSC, Proceedings",
+   "Issn": "11106972",
+   "SJR": "0,133",
+   "Sourceid": "21101222664",
+   "Position": 488
+  },
+  {
+   "Title": "Petroleum and Chemical Industry Conference Europe Conference Proceedings, PCIC EUROPE",
+   "Issn": "2166949X, 21669503",
+   "SJR": "0,133",
+   "Sourceid": "21100218133",
+   "Position": 488
+  },
+  {
+   "Title": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "Issn": "21595399, 23743468",
+   "SJR": "0,133",
+   "Sourceid": "21101185504",
+   "Position": 488
+  },
+  {
+   "Title": "Scripta Instituti Donneriani Aboensis",
+   "Issn": "23434937",
+   "SJR": "0,133",
+   "Sourceid": "21100999216",
+   "Position": 488
+  },
+  {
+   "Title": "Building Simulation Conference Proceedings",
+   "Issn": "25222708",
+   "SJR": "0,132",
+   "Sourceid": "21101047714",
+   "Position": 494
+  },
+  {
+   "Title": "SESAR Innovation Days",
+   "Issn": "07701268",
+   "SJR": "0,132",
+   "Sourceid": "21100808641",
+   "Position": 494
+  },
+  {
+   "Title": "International Conference on Photonics, Optics and Laser Technology",
+   "Issn": "21844364",
+   "SJR": "0,131",
+   "Sourceid": "21101180311",
+   "Position": 496
+  },
+  {
+   "Title": "Komp'juternaja Lingvistika i Intellektual'nye Tehnologii",
+   "Issn": "20757182, 22217932",
+   "SJR": "0,131",
+   "Sourceid": "21100325444",
+   "Position": 496
+  },
+  {
+   "Title": "Proceedings of International Conference on ASIC",
+   "Issn": "2162755X, 21627541",
+   "SJR": "0,131",
+   "Sourceid": "21100201976",
+   "Position": 496
+  },
+  {
+   "Title": "Australasian Conference on Robotics and Automation, ACRA",
+   "Issn": "14482053",
+   "SJR": "0,130",
+   "Sourceid": "21100244866",
+   "Position": 499
+  },
+  {
+   "Title": "International Conference of Control, Dynamic Systems, and Robotics",
+   "Issn": "23685433",
+   "SJR": "0,130",
+   "Sourceid": "21100854753",
+   "Position": 499
+  },
+  {
+   "Title": "International Conference on Geoinformatics",
+   "Issn": "2161024X, 21610258",
+   "SJR": "0,130",
+   "Sourceid": "21100285411",
+   "Position": 499
+  },
+  {
+   "Title": "International Conference on Quality Engineering and Management",
+   "Issn": "21843481",
+   "SJR": "0,130",
+   "Sourceid": "21101023676",
+   "Position": 499
+  },
+  {
+   "Title": "International Joint Conference on Computational Intelligence",
+   "Issn": "21843236",
+   "SJR": "0,130",
+   "Sourceid": "21101209157",
+   "Position": 499
+  },
+  {
+   "Title": "Proceedings of the International Conference of DAAAM Baltic \"Industrial Engineering\"",
+   "Issn": "2346612X, 23466138",
+   "SJR": "0,130",
+   "Sourceid": "21100364188",
+   "Position": 499
+  },
+  {
+   "Title": "Proceedings of the International Conference on Natural Hazards and Infrastructure",
+   "Issn": "26234513",
+   "SJR": "0,130",
+   "Sourceid": "21101042902",
+   "Position": 499
+  },
+  {
+   "Title": "World Congress on Civil, Structural, and Environmental Engineering",
+   "Issn": "23715294",
+   "SJR": "0,130",
+   "Sourceid": "21100856783",
+   "Position": 499
+  },
+  {
+   "Title": "International Conference on Complexity, Future Information Systems and Risk, COMPLEXIS - Proceedings",
+   "Issn": "21845034",
+   "SJR": "0,129",
+   "Sourceid": "21101107956",
+   "Position": 507
+  },
+  {
+   "Title": "International Conference on Computer-Human Interaction Research and Applications, CHIRA - Proceedings",
+   "Issn": "21843244",
+   "SJR": "0,129",
+   "Sourceid": "21101131210",
+   "Position": 507
+  },
+  {
+   "Title": "International Symposium on Graphic Engineering and Design",
+   "Issn": "26201437, 26201429",
+   "SJR": "0,129",
+   "Sourceid": "21101056949",
+   "Position": 507
+  },
+  {
+   "Title": "International Workshop on Cellular Nanoscale Networks and their Applications",
+   "Issn": "21650179, 21650160",
+   "SJR": "0,129",
+   "Sourceid": "21100223105",
+   "Position": 507
+  },
+  {
+   "Title": "Proceedings of the International Conference on Electronic Business (ICEB)",
+   "Issn": "16830040",
+   "SJR": "0,128",
+   "Sourceid": "21100228517",
+   "Position": 511
+  },
+  {
+   "Title": "Actes (IFSTTAR)",
+   "Issn": "2115418X",
+   "SJR": "0,127",
+   "Sourceid": "21101046136",
+   "Position": 512
+  },
+  {
+   "Title": "IEEE International Symposium for Design and Technology of Electronics Packages, SIITME - Conference Proceedings",
+   "Issn": "26427036, 2641287X",
+   "SJR": "0,127",
+   "Sourceid": "21101211357",
+   "Position": 512
+  },
+  {
+   "Title": "International Symposium on Ocean Electronics, SYMPOL",
+   "Issn": "23265566, 23265558",
+   "SJR": "0,127",
+   "Sourceid": "21100298636",
+   "Position": 512
+  },
+  {
+   "Title": "Proceedings of Forum Acusticum",
+   "Issn": "22213767",
+   "SJR": "0,127",
+   "Sourceid": "21100215116",
+   "Position": 512
+  },
+  {
+   "Title": "European Biomass Conference and Exhibition Proceedings",
+   "Issn": "22825819",
+   "SJR": "0,126",
+   "Sourceid": "21100814500",
+   "Position": 516
+  },
+  {
+   "Title": "International Conference on Smart Cities and Green ICT Systems, SMARTGREENS - Proceedings",
+   "Issn": "21844968",
+   "SJR": "0,126",
+   "Sourceid": "21101107948",
+   "Position": 516
+  },
+  {
+   "Title": "Proceedings of Science",
+   "Issn": "18248039",
+   "SJR": "0,126",
+   "Sourceid": "21100253049",
+   "Position": 516
+  },
+  {
+   "Title": "Proceedings of the International Congress on Acoustics",
+   "Issn": "24151599, 22267808",
+   "SJR": "0,126",
+   "Sourceid": "21101033887",
+   "Position": 516
+  },
+  {
+   "Title": "COMPDYN Proceedings",
+   "Issn": "26233347",
+   "SJR": "0,125",
+   "Sourceid": "21100944430",
+   "Position": 520
+  },
+  {
+   "Title": "China International Conference on Electricity Distribution, CICED",
+   "Issn": "2161749X, 21617481",
+   "SJR": "0,125",
+   "Sourceid": "21100241614",
+   "Position": 520
+  },
+  {
+   "Title": "International Heat Transfer Conference",
+   "Issn": "2377424X",
+   "SJR": "0,125",
+   "Sourceid": "21100914700",
+   "Position": 520
+  },
+  {
+   "Title": "International Maritime Transport and Logistics Conference",
+   "Issn": "29743141, 29743133",
+   "SJR": "0,125",
+   "Sourceid": "21101180049",
+   "Position": 520
+  },
+  {
+   "Title": "Proceedings of the IEEE International Conference on Intelligent Data Acquisition and Advanced Computing Systems: Technology and Applications, IDAACS",
+   "Issn": "27704262, 27704254",
+   "SJR": "0,125",
+   "Sourceid": "21101201072",
+   "Position": 520
+  },
+  {
+   "Title": "Proceedings of the International Beam Instrumentation Conference, IBIC",
+   "Issn": "26735350",
+   "SJR": "0,125",
+   "Sourceid": "21101201602",
+   "Position": 520
+  },
+  {
+   "Title": "fib Symposium",
+   "Issn": "26174820",
+   "SJR": "0,125",
+   "Sourceid": "21101097336",
+   "Position": 520
+  },
+  {
+   "Title": "Asphalt Paving Technology: Association of Asphalt Paving Technologists-Proceedings of the Technical Sessions",
+   "Issn": "02702932",
+   "SJR": "0,124",
+   "Sourceid": "14507",
+   "Position": 527
+  },
+  {
+   "Title": "IFMBE Proceedings",
+   "Issn": "16800737",
+   "SJR": "0,124",
+   "Sourceid": "19400157277",
+   "Position": 527
+  },
+  {
+   "Title": "Proceedings ICSIT, International Conference on Society and Information Technologies",
+   "Issn": "27716368, 27716376",
+   "SJR": "0,124",
+   "Sourceid": "21101181901",
+   "Position": 527
+  },
+  {
+   "Title": "Proceedings of the International Conference on Dublin Core and Metadata Applications",
+   "Issn": "19391358, 19391366",
+   "SJR": "0,124",
+   "Sourceid": "21100223504",
+   "Position": 527
+  },
+  {
+   "Title": "Proceedings of the Summer School Francesco Turco",
+   "Issn": "22838996",
+   "SJR": "0,124",
+   "Sourceid": "21100429166",
+   "Position": 527
+  },
+  {
+   "Title": "Stuttgarter Symposium fur Produktentwicklung",
+   "Issn": "23644885",
+   "SJR": "0,124",
+   "Sourceid": "21101068028",
+   "Position": 527
+  },
+  {
+   "Title": "UNCECOMP Proceedings",
+   "Issn": "26233339",
+   "SJR": "0,124",
+   "Sourceid": "21101068167",
+   "Position": 527
+  },
+  {
+   "Title": "Colloquium in Information Science and Technology, CIST",
+   "Issn": "2327185X, 23271884",
+   "SJR": "0,123",
+   "Sourceid": "21100400809",
+   "Position": 534
+  },
+  {
+   "Title": "Moratuwa Engineering Research Conference, MERCon",
+   "Issn": "2691364X, 28315537",
+   "SJR": "0,123",
+   "Sourceid": "21101200223",
+   "Position": 534
+  },
+  {
+   "Title": "Proceedings - International Ural Conference on Measurements, UralCon",
+   "Issn": "27680797, 27680789",
+   "SJR": "0,123",
+   "Sourceid": "21101131202",
+   "Position": 534
+  },
+  {
+   "Title": "CESARE Conference Publications",
+   "Issn": "27886204",
+   "SJR": "0,122",
+   "Sourceid": "21101093550",
+   "Position": 537
+  },
+  {
+   "Title": "Eceee Summer Study Proceedings",
+   "Issn": "16537025, 20017960",
+   "SJR": "0,122",
+   "Sourceid": "21100983205",
+   "Position": 537
+  },
+  {
+   "Title": "Proceedings II of the Conference Student EEICT",
+   "Issn": "27881334",
+   "SJR": "0,122",
+   "Sourceid": "21101156916",
+   "Position": 537
+  },
+  {
+   "Title": "IEEE International Conference on Nano/Molecular Medicine and Engineering, NANOMED",
+   "Issn": "21596972, 21596964",
+   "SJR": "0,121",
+   "Sourceid": "21100244939",
+   "Position": 540
+  },
+  {
+   "Title": "Offshore Site Investigation and Geotechnics",
+   "Issn": "27546322",
+   "SJR": "0,121",
+   "Sourceid": "21101256310",
+   "Position": 540
+  },
+  {
+   "Title": "Proceedings of the Thermal and Fluids Engineering Summer Conference",
+   "Issn": "23791748",
+   "SJR": "0,121",
+   "Sourceid": "21100970227",
+   "Position": 540
+  },
+  {
+   "Title": "Annual IEEE Semiconductor Thermal Measurement and Management Symposium",
+   "Issn": "10652221",
+   "SJR": "0,120",
+   "Sourceid": "120079",
+   "Position": 543
+  },
+  {
+   "Title": "IEEE International Pulsed Power Conference",
+   "Issn": "21584915, 21584923",
+   "SJR": "0,120",
+   "Sourceid": "21100879002",
+   "Position": 543
+  },
+  {
+   "Title": "IEEE Workshop on Microelectronics and Electron Devices, WMED",
+   "Issn": "19473834, 19473842",
+   "SJR": "0,120",
+   "Sourceid": "21100253380",
+   "Position": 543
+  },
+  {
+   "Title": "Proceedings from the International Congress on Project Management and Engineering",
+   "Issn": "26955067",
+   "SJR": "0,120",
+   "Sourceid": "21101083163",
+   "Position": 543
+  },
+  {
+   "Title": "Proceedings of the European Conference on Research Methods in Business and Management Studies",
+   "Issn": "20490976, 20490968",
+   "SJR": "0,120",
+   "Sourceid": "21100878565",
+   "Position": 543
+  },
+  {
+   "Title": "RAD Conference Proceedings",
+   "Issn": "24664626",
+   "SJR": "0,120",
+   "Sourceid": "21100888801",
+   "Position": 543
+  },
+  {
+   "Title": "CERN-Proceedings",
+   "Issn": "20788835",
+   "SJR": "0,119",
+   "Sourceid": "21100261934",
+   "Position": 549
+  },
+  {
+   "Title": "International Conference on Applied Electronics",
+   "Issn": "18037232",
+   "SJR": "0,119",
+   "Sourceid": "20500195429",
+   "Position": 549
+  },
+  {
+   "Title": "Proceedings of the Biennial Baltic Electronics Conference, BEC",
+   "Issn": "17363705",
+   "SJR": "0,119",
+   "Sourceid": "21100228125",
+   "Position": 549
+  },
+  {
+   "Title": "Proceedings of the ECCOMAS Thematic Conference on Multibody Dynamics",
+   "Issn": "25239589",
+   "SJR": "0,119",
+   "Sourceid": "21101183609",
+   "Position": 549
+  },
+  {
+   "Title": "Proceedings of the International Conference on Port and Ocean Engineering under Arctic Conditions, POAC",
+   "Issn": "20777841, 03766756",
+   "SJR": "0,119",
+   "Sourceid": "21100316016",
+   "Position": 549
+  },
+  {
+   "Title": "Proceedings of the International Display Workshops",
+   "Issn": "18832490",
+   "SJR": "0,119",
+   "Sourceid": "21100222917",
+   "Position": 549
+  },
+  {
+   "Title": "Lecture Notes in Engineering and Computer Science",
+   "Issn": "20780958, 20780966",
+   "SJR": "0,118",
+   "Sourceid": "21100218002",
+   "Position": 555
+  },
+  {
+   "Title": "Revista Mexicana de Astronomia y Astrofisica: Serie de Conferencias",
+   "Issn": "14052059",
+   "SJR": "0,118",
+   "Sourceid": "8000153116",
+   "Position": 555
+  },
+  {
+   "Title": "Thermal Performance of the Exterior Envelopes of Whole Buildings",
+   "Issn": "21668469",
+   "SJR": "0,118",
+   "Sourceid": "21100877819",
+   "Position": 555
+  },
+  {
+   "Title": "Proceedings of the Information Systems Education Conference, ISECON",
+   "Issn": "21671435",
+   "SJR": "0,117",
+   "Sourceid": "21100220482",
+   "Position": 558
+  },
+  {
+   "Title": "Annual Technical Conference - ANTEC, Conference Proceedings",
+   "Issn": "07375921",
+   "SJR": "0,116",
+   "Sourceid": "21101214483",
+   "Position": 559
+  },
+  {
+   "Title": "International Conference on Optical MEMS and Nanophotonics",
+   "Issn": "21605033, 21605041",
+   "SJR": "0,115",
+   "Sourceid": "20600195634",
+   "Position": 560
+  },
+  {
+   "Title": "NANOCON Conference Proceedings - International Conference on Nanomaterials",
+   "Issn": "2694930X",
+   "SJR": "0,115",
+   "Sourceid": "21101029720",
+   "Position": 560
+  },
+  {
+   "Title": "Pan American Health Care Exchanges, PAHCE",
+   "Issn": "2327817X, 23278161",
+   "SJR": "0,115",
+   "Sourceid": "21100258421",
+   "Position": 560
+  },
+  {
+   "Title": "Proceedings - Ivannikov ISPRAS Open Conference",
+   "Issn": "27679535",
+   "SJR": "0,115",
+   "Sourceid": "21101131212",
+   "Position": 560
+  },
+  {
+   "Title": "Proceedings of the International Conference BIOMDLORE",
+   "Issn": "23450630",
+   "SJR": "0,115",
+   "Sourceid": "21100881659",
+   "Position": 560
+  },
+  {
+   "Title": "Proceedings of the International Congress on Modelling and Simulation, MODSIM",
+   "Issn": "29818001",
+   "SJR": "0,115",
+   "Sourceid": "21101186900",
+   "Position": 560
+  },
+  {
+   "Title": "Building Simulation Applications",
+   "Issn": "25316702",
+   "SJR": "0,114",
+   "Sourceid": "21100866692",
+   "Position": 566
+  },
+  {
+   "Title": "Energy Proceedings",
+   "Issn": "20042965",
+   "SJR": "0,114",
+   "Sourceid": "21101214479",
+   "Position": 566
+  },
+  {
+   "Title": "India International Conference on Power Electronics, IICPE",
+   "Issn": "21603170, 21603162",
+   "SJR": "0,114",
+   "Sourceid": "21100232209",
+   "Position": 566
+  },
+  {
+   "Title": "International Conference on Construction in the 21st Century",
+   "Issn": "26401177",
+   "SJR": "0,114",
+   "Sourceid": "21101039095",
+   "Position": 566
+  },
+  {
+   "Title": "International Conference on Structural Health Monitoring of Intelligent Infrastructure: Transferring Research into Practice, SHMII",
+   "Issn": "25643738",
+   "SJR": "0,114",
+   "Sourceid": "21101089946",
+   "Position": 566
+  },
+  {
+   "Title": "Proceedings of the Coastal Engineering Conference",
+   "Issn": "01613782",
+   "SJR": "0,114",
+   "Sourceid": "110699",
+   "Position": 566
+  },
+  {
+   "Title": "Proceedings of the International Workshop on Simulation for Energy, Sustainable Development and Environment, SESDE",
+   "Issn": "27240061",
+   "SJR": "0,114",
+   "Sourceid": "21101190450",
+   "Position": 566
+  },
+  {
+   "Title": "Proceedings of the LACCEI international Multi-conference for Engineering, Education and Technology",
+   "Issn": "24146390",
+   "SJR": "0,114",
+   "Sourceid": "21100907750",
+   "Position": 566
+  },
+  {
+   "Title": "Optical Characterization of Materials",
+   "Issn": "25107240",
+   "SJR": "0,113",
+   "Sourceid": "21101129708",
+   "Position": 574
+  },
+  {
+   "Title": "REHABEND",
+   "Issn": "23868198",
+   "SJR": "0,113",
+   "Sourceid": "21100826749",
+   "Position": 574
+  },
+  {
+   "Title": "Textile Bioengineering and Informatics Symposium Proceedings, TBIS",
+   "Issn": "19423438",
+   "SJR": "0,113",
+   "Sourceid": "21101212280",
+   "Position": 574
+  },
+  {
+   "Title": "IEEE International Conference on Adaptive Science and Technology, ICAST",
+   "Issn": "23269413, 23269448",
+   "SJR": "0,112",
+   "Sourceid": "21100298054",
+   "Position": 577
+  },
+  {
+   "Title": "Proceedings of the Brazilian Symposium on GeoInformatics",
+   "Issn": "21794847",
+   "SJR": "0,112",
+   "Sourceid": "21100222564",
+   "Position": 577
+  },
+  {
+   "Title": "Proceedings of the IAHR World Congress",
+   "Issn": "2521716X, 25217119",
+   "SJR": "0,112",
+   "Sourceid": "21101171585",
+   "Position": 577
+  },
+  {
+   "Title": "IEEE International Symposium on Personal, Indoor and Mobile Radio Communications, PIMRC",
+   "Issn": "21669589, 21669570",
+   "SJR": "0,111",
+   "Sourceid": "21101245832",
+   "Position": 580
+  },
+  {
+   "Title": "International Conference on Efficient Building Design: Material and HVAC Equipment Technologies",
+   "Issn": "25725688",
+   "SJR": "0,111",
+   "Sourceid": "21101027431",
+   "Position": 580
+  },
+  {
+   "Title": "International Conference on Multidisciplinary Research",
+   "Issn": "16943597, 16943600",
+   "SJR": "0,111",
+   "Sourceid": "21101057627",
+   "Position": 580
+  },
+  {
+   "Title": "Proceedings of the International Association of Maritime Universities Conference",
+   "Issn": "27066762, 27066754",
+   "SJR": "0,111",
+   "Sourceid": "21101125509",
+   "Position": 580
+  },
+  {
+   "Title": "Underwater Acoustic Conference and Exhibition Series",
+   "Issn": "24080195",
+   "SJR": "0,111",
+   "Sourceid": "21101187705",
+   "Position": 580
+  },
+  {
+   "Title": "Bled Workshops in Physics",
+   "Issn": "15804992",
+   "SJR": "0,110",
+   "Sourceid": "21100244642",
+   "Position": 585
+  },
+  {
+   "Title": "Deutsche Gesellschaft fur Medizinische Informatik, Biometrie und Epidemiologie e.V. (GMDS)",
+   "Issn": "18609171, 18608779",
+   "SJR": "0,110",
+   "Sourceid": "21100244819",
+   "Position": 585
+  },
+  {
+   "Title": "Asia Pacific Conference on Postgraduate Research in Microelectronics and Electronics",
+   "Issn": "21592144, 21592160",
+   "SJR": "0,109",
+   "Sourceid": "20500195432",
+   "Position": 587
+  },
+  {
+   "Title": "Atas da Conferencia da Associacao Portuguesa de Sistemas de Informacao",
+   "Issn": "2183489X",
+   "SJR": "0,109",
+   "Sourceid": "21100854422",
+   "Position": 587
+  },
+  {
+   "Title": "Forum Bildverarbeitung",
+   "Issn": "25107224",
+   "SJR": "0,109",
+   "Sourceid": "21101213847",
+   "Position": 587
+  },
+  {
+   "Title": "Proceedings of the International School of Physics \"Enrico Fermi\"",
+   "Issn": "18798195, 0074784X",
+   "SJR": "0,109",
+   "Sourceid": "21100258766",
+   "Position": 587
+  },
+  {
+   "Title": "Recent Advances in Slavonic Natural Language Processing",
+   "Issn": "23364289",
+   "SJR": "0,109",
+   "Sourceid": "21100900000",
+   "Position": 587
+  },
+  {
+   "Title": "ZEMCH International Conference",
+   "Issn": "26522926",
+   "SJR": "0,109",
+   "Sourceid": "21101079206",
+   "Position": 587
+  },
+  {
+   "Title": "Advances in the Astronautical Sciences",
+   "Issn": "00653438",
+   "SJR": "0,108",
+   "Sourceid": "12376",
+   "Position": 593
+  },
+  {
+   "Title": "GMM-Fachberichte",
+   "Issn": "14323419",
+   "SJR": "0,108",
+   "Sourceid": "21101033939",
+   "Position": 593
+  },
+  {
+   "Title": "ICAS Proceedings",
+   "Issn": "10259090, 29584647",
+   "SJR": "0,108",
+   "Sourceid": "21101164607",
+   "Position": 593
+  },
+  {
+   "Title": "Proceedings - IEEE CHILEAN Conference on Electrical, Electronics Engineering, Information and Communication Technologies, ChileCon",
+   "Issn": "28321537, 28321529",
+   "SJR": "0,108",
+   "Sourceid": "21101211866",
+   "Position": 593
+  },
+  {
+   "Title": "Proceedings of International Conference Royal Institution of Naval Architects",
+   "Issn": "27526569",
+   "SJR": "0,108",
+   "Sourceid": "21101115708",
+   "Position": 593
+  },
+  {
+   "Title": "eLearning and Software for Education Conference",
+   "Issn": "20668821, 2066026X",
+   "SJR": "0,108",
+   "Sourceid": "21100983203",
+   "Position": 593
+  },
+  {
+   "Title": "DGMK Tagungsbericht",
+   "Issn": "14339013",
+   "SJR": "0,107",
+   "Sourceid": "15800",
+   "Position": 599
+  },
+  {
+   "Title": "International Conference on Thermal Engineering",
+   "Issn": "25629034",
+   "SJR": "0,107",
+   "Sourceid": "21101196070",
+   "Position": 599
+  },
+  {
+   "Title": "Proceedings of the International CDIO Conference",
+   "Issn": "20021593",
+   "SJR": "0,107",
+   "Sourceid": "21101130994",
+   "Position": 599
+  },
+  {
+   "Title": "Proceedings of the World Congress on Electrical Engineering and Computer Systems and Science",
+   "Issn": "2369811X",
+   "SJR": "0,107",
+   "Sourceid": "21101120437",
+   "Position": 599
+  },
+  {
+   "Title": "Convegno Nazionale di Bioingegneria",
+   "Issn": "27242129",
+   "SJR": "0,106",
+   "Sourceid": "21101138614",
+   "Position": 603
+  },
+  {
+   "Title": "Proceedings of the International Conference on Sensing Technology, ICST",
+   "Issn": "21568065, 21568073",
+   "SJR": "0,106",
+   "Sourceid": "21100198520",
+   "Position": 603
+  },
+  {
+   "Title": "Proceedings - International Conference on Smart-Green Technology in Electrical and Information Systems, ICSGTEIS",
+   "Issn": "28313992, 2831400X",
+   "SJR": "0,105",
+   "Sourceid": "21101207002",
+   "Position": 605
+  },
+  {
+   "Title": "Proceedings of International Conference on Research in Education and Science",
+   "Issn": "28336747",
+   "SJR": "0,105",
+   "Sourceid": "21101130995",
+   "Position": 605
+  },
+  {
+   "Title": "Proceedings of the World Congress on New Technologies",
+   "Issn": "23698128",
+   "SJR": "0,105",
+   "Sourceid": "21100856780",
+   "Position": 605
+  },
+  {
+   "Title": "International Conference on Digital Printing Technologies",
+   "Issn": "21694362",
+   "SJR": "0,104",
+   "Sourceid": "56965",
+   "Position": 608
+  },
+  {
+   "Title": "International Research Symposium on PBL",
+   "Issn": "24463833",
+   "SJR": "0,104",
+   "Sourceid": "21101056431",
+   "Position": 608
+  },
+  {
+   "Title": "Memorie della Societa Astronomica Italiana - Journal of the Italian Astronomical Society",
+   "Issn": "1824016X",
+   "SJR": "0,104",
+   "Sourceid": "21100390419",
+   "Position": 608
+  },
+  {
+   "Title": "Proceedings of the International Defense and Homeland Security Simulation Workshop, DHSS",
+   "Issn": "27240363",
+   "SJR": "0,104",
+   "Sourceid": "21101190455",
+   "Position": 608
+  },
+  {
+   "Title": "Technische Berichte des Hasso-Plattner-Instituts fur Softwaresystemtechnik an der Universitat Potsdam",
+   "Issn": "16135652, 21911665",
+   "SJR": "0,104",
+   "Sourceid": "21100245108",
+   "Position": 608
+  },
+  {
+   "Title": "World Congress on Recent Advances in Nanotechnology",
+   "Issn": "23715308",
+   "SJR": "0,104",
+   "Sourceid": "21100856785",
+   "Position": 608
+  },
+  {
+   "Title": "IEEE International Conference on Plasma Science",
+   "Issn": "07309244",
+   "SJR": "0,103",
+   "Sourceid": "17262",
+   "Position": 614
+  },
+  {
+   "Title": "Proceedings of International Conference on Computers and Industrial Engineering, CIE",
+   "Issn": "21648689",
+   "SJR": "0,103",
+   "Sourceid": "21100284931",
+   "Position": 614
+  },
+  {
+   "Title": "Proceedings of the International Telemetering Conference",
+   "Issn": "08845123",
+   "SJR": "0,103",
+   "Sourceid": "69495",
+   "Position": 614
+  },
+  {
+   "Title": "Annual Technical Conference - ANTEC, Conference Proceedings",
+   "Issn": "-",
+   "SJR": "0,102",
+   "Sourceid": "53842",
+   "Position": 617
+  },
+  {
+   "Title": "Ka and Broadband Communications Conference",
+   "Issn": "25736124",
+   "SJR": "0,102",
+   "Sourceid": "21100869814",
+   "Position": 617
+  },
+  {
+   "Title": "Proceedings of the Symposium on the Application of Geophyics to Engineering and Environmental Problems, SAGEEP",
+   "Issn": "15548015",
+   "SJR": "0,102",
+   "Sourceid": "21100217229",
+   "Position": 617
+  },
+  {
+   "Title": "World Sustainable Development Outlook",
+   "Issn": "17488133",
+   "SJR": "0,102",
+   "Sourceid": "21101185195",
+   "Position": 617
+  },
+  {
+   "Title": "Balisage Series on Markup Technologies",
+   "Issn": "19472609",
+   "SJR": "0,101",
+   "Sourceid": "21100222526",
+   "Position": 621
+  },
+  {
+   "Title": "Clovek, Stavba a Uzemni Planovani - Man, Building and Urban Planning",
+   "Issn": "23367687, 23367695",
+   "SJR": "0,101",
+   "Sourceid": "21101111728",
+   "Position": 621
+  },
+  {
+   "Title": "De Gruyter Proceedings in Mathematics",
+   "Issn": "29424828, 29424801",
+   "SJR": "0,101",
+   "Sourceid": "21101219670",
+   "Position": 621
+  },
+  {
+   "Title": "GLOCAL Conference Proceedings",
+   "Issn": "27078647",
+   "SJR": "0,101",
+   "Sourceid": "21101060885",
+   "Position": 621
+  },
+  {
+   "Title": "International Conference on Design and Semantics of Form and Movement",
+   "Issn": "27066150",
+   "SJR": "0,101",
+   "Sourceid": "21101214762",
+   "Position": 621
+  },
+  {
+   "Title": "International Conference on Lead-Acid Batteries,LABAT",
+   "Issn": "23674881, 27388468",
+   "SJR": "0,101",
+   "Sourceid": "21101239979",
+   "Position": 621
+  },
+  {
+   "Title": "International Conferences on Transport and Sedimentation of Solid Particles",
+   "Issn": "12323071",
+   "SJR": "0,101",
+   "Sourceid": "21100843120",
+   "Position": 621
+  },
+  {
+   "Title": "Proceedings of the International Conference of Theoretical and Applied Nanoscience and Nanotechnology",
+   "Issn": "25611070",
+   "SJR": "0,101",
+   "Sourceid": "21101180529",
+   "Position": 621
+  },
+  {
+   "Title": "Simulation Series",
+   "Issn": "07359276",
+   "SJR": "0,101",
+   "Sourceid": "12193",
+   "Position": 621
+  },
+  {
+   "Title": "Ammonia Plant Safety and Related Facilities",
+   "Issn": "03607011",
+   "SJR": "0,100",
+   "Sourceid": "16328",
+   "Position": 630
+  },
+  {
+   "Title": "International Conference on Metamaterials, Photonic Crystals and Plasmonics",
+   "Issn": "24291390",
+   "SJR": "0,100",
+   "Sourceid": "21101179290",
+   "Position": 630
+  },
+  {
+   "Title": "Proceedings - Rapid Excavation and Tunneling Conference",
+   "Issn": "10459065",
+   "SJR": "0,100",
+   "Sourceid": "27918",
+   "Position": 630
+  }
+ ]
+}

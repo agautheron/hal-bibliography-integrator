@@ -101,6 +101,53 @@ function base_structure() {
     return artscoreContainer;
 }
 
+function display_citations(col, { nb, url, source }) {
+    const item = col.querySelector("#artscoreCitations");
+    item.title = `${nb} citation${nb < 2 ? "" : "s"} (${source})`;
+    item.innerHTML = "<a href='" + url + "' target='_blank'>" + nb + '<i class="fa-solid fa-quote-right"></i>' + "</a>";
+}
+
+/* Conference papers and posters: rank of the conference, with its origin below, and citations */
+export function display_confscore(row, confData) {
+    const { conference, citations } = confData;
+    if (!conference["success"] && !citations["success"]) {
+        return;
+    }
+
+    const col = base_structure();
+    col.classList.add("artscore-column", "artscore-conference");
+    const origin = col.querySelector("#artscoreRow2");
+    origin.replaceChildren();
+
+    if (conference["success"]) {
+        // The values may come from the user's table: textContent only
+        const make = (text) => {
+            const element = document.createElement(conference["url"] ? "a" : "span");
+            if (conference["url"]) {
+                element.href = conference["url"];
+                element.target = "_blank";
+            }
+            element.textContent = text;
+            return element;
+        };
+
+        const badge = make(conference["rank"]);
+        badge.classList.add("artscore-q", `artscore-q-${[1, 2, 3, 4].includes(conference["level"]) ? conference["level"] : "none"}`);
+        const quartile = col.querySelector("#artscoreQuartile");
+        quartile.classList.add("artscore-q");
+        quartile.appendChild(badge);
+
+        origin.appendChild(make(conference["label"]));
+        origin.title = quartile.title = conference["title"];
+    }
+
+    if (citations["success"]) {
+        display_citations(col, citations);
+    }
+
+    row.appendChild(col);
+}
+
 export function display_artscore(row, artData, debug = false) {
     var col = base_structure();
     col.classList.add("artscore-column");
@@ -153,10 +200,7 @@ export function display_artscore(row, artData, debug = false) {
 
     // Citation
     if (artData["citations"]["success"]) {
-        const { nb, url, source } = artData["citations"];
-        const itm2 = col.querySelector("#artscoreCitations");
-        itm2.title = `${nb} citation${nb < 2 ? "" : "s"} (${source})`;
-        itm2.innerHTML = "<a href='" + url + "' target='_blank'>" + nb + '<i class="fa-solid fa-quote-right"></i>' + "</a>";
+        display_citations(col, artData["citations"]);
     }
 
     // Journal impact: OpenAlex 2-year mean citedness or Scopus CiteScore
