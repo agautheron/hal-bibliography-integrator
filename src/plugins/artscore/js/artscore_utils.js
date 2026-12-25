@@ -33,13 +33,6 @@ export function validate_hbi_artscore_config(hbi_config) {
         throw new Error("'types' in hbi_config['plugins']['artscore'] must be a list of 'ART', 'COMM', 'POSTER'");
     }
 
-    // Conference ranking: table of the user first, then the SJR quartile among proceedings
-    artscore["conferences"] = artscore["conferences"] ?? [];
-    artscore["conferenceSjr"] = artscore["conferenceSjr"] ?? true;
-    if (!Array.isArray(artscore["conferences"]) || artscore["conferences"].some(c => !c["match"] || !c["rank"] || !c["source"])) {
-        throw new Error("'conferences' in hbi_config['plugins']['artscore'] must be a list of { match, rank, source }");
-    }
-
     // Set default value for the 'doit' key
     if (hbi_config["plugins"]["artscore"]["doit"] == 'undefined') {
         hbi_config["plugins"]["artscore"]["doit"] = true;

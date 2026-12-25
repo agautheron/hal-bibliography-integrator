@@ -107,44 +107,12 @@ function display_citations(col, { nb, url, source }) {
     item.innerHTML = "<a href='" + url + "' target='_blank'>" + nb + '<i class="fa-solid fa-quote-right"></i>' + "</a>";
 }
 
-/* Conference papers and posters: rank of the conference, with its origin below, and citations */
-export function display_confscore(row, confData) {
-    const { conference, citations } = confData;
-    if (!conference["success"] && !citations["success"]) {
-        return;
-    }
-
+/* Conference papers and posters: number of citations only */
+export function display_confscore(row, citations) {
     const col = base_structure();
-    col.classList.add("artscore-column", "artscore-conference");
-    const origin = col.querySelector("#artscoreRow2");
-    origin.replaceChildren();
-
-    if (conference["success"]) {
-        // The values may come from the user's table: textContent only
-        const make = (text) => {
-            const element = document.createElement(conference["url"] ? "a" : "span");
-            if (conference["url"]) {
-                element.href = conference["url"];
-                element.target = "_blank";
-            }
-            element.textContent = text;
-            return element;
-        };
-
-        const badge = make(conference["rank"]);
-        badge.classList.add("artscore-q", `artscore-q-${[1, 2, 3, 4].includes(conference["level"]) ? conference["level"] : "none"}`);
-        const quartile = col.querySelector("#artscoreQuartile");
-        quartile.classList.add("artscore-q");
-        quartile.appendChild(badge);
-
-        origin.appendChild(make(conference["label"]));
-        origin.title = quartile.title = conference["title"];
-    }
-
-    if (citations["success"]) {
-        display_citations(col, citations);
-    }
-
+    col.classList.add("artscore-column");
+    col.querySelector("#artscoreRow2").remove();
+    display_citations(col, citations);
     row.appendChild(col);
 }
 

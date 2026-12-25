@@ -25,10 +25,12 @@ function add_artscore(data, config, debug = false) {
 
 function add_confscore(data, config, debug = false) {
   const row = document.getElementById(`row-${data["halId_s"]}`);
-  get_confdata(data, config, debug).then(confData => {
-    display_confscore(row, confData);
+  get_confdata(data, config, debug).then(citations => {
+    if (citations) {
+      display_confscore(row, citations);
+    }
   }).catch(error => {
-    console.error("ERROR HBI ARTSCORE: Not able to get conference details", error)
+    console.error("ERROR HBI ARTSCORE: Not able to display citations", error)
   })
 }
 
